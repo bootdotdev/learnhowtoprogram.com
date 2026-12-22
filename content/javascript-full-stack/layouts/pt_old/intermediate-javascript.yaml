@@ -1,0 +1,13 @@
+title: Intermediate JavaScript
+show_weeks_and_days: true
+homepage: index-pt-old.md
+sections:
+  - pt_old_0_setting-up-javascript.yaml
+  - pt_old_1_object-oriented-javascript.yaml
+  - pt_old_2_object-oriented-javascript-part-2.yaml
+  - pt_old_3_test-driven-development-and-environments-with-javascript.yaml
+  - pt_old_4_test-driven-development-and-environments-with-javascript-part-2.yaml
+  - pt_old_5_asynchrony-and-apis.yaml
+  - pt_old_6_asynchrony-and-apis-part-2.yaml
+  - pt_old_7_team-week.yaml
+  - pt_old_8_team-week-part-2.yaml

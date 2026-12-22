@@ -1,0 +1,8 @@
+title: Pre-work
+show_weeks_and_days: false
+homepage: index.md
+sections:
+  - ft_0_enrollment-process.yaml
+  - ft_0_getting-started-at-epicodus.yaml
+  - ft_0_getting-started-with-working-remotely.yaml
+  - ft_0_getting-started-with-intro-to-programming.yaml

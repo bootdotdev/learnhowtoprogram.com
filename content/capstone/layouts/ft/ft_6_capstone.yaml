@@ -1,0 +1,54 @@
+section: 'Team Week'
+order: 6
+repo: capstone
+directory: 6_capstone-week-6
+lessons:
+  - title: Team Week Objectives
+    filename: team_week_capstone.md
+    day: weekend
+    type: lesson
+  - title: 'Git with Collaborators: Setup'
+    filename: git_with_collaborators_setup.md
+    day: weekend
+    type: lesson
+    repo: shared-full-stack
+  - title: 'Git with Collaborators: Workflow'
+    filename: git_with_collaborators_workflow.md
+    day: weekend
+    type: lesson
+    repo: shared-full-stack
+  - title: Rewriting History with Git
+    filename: git_rewriting_history.md
+    day: weekend
+    type: lesson
+    repo: shared-full-stack
+  - title: Learning More About Git
+    filename: learning_more_about_git.md
+    day: weekend
+    type: lesson
+    repo: shared-full-stack
+  - title: Practicing the Git Workflow
+    filename: practicing_git_workflow.md
+    day: weekend
+    type: lesson
+    repo: shared-full-stack
+  - title: Pull Requests with Branches
+    filename: pull_requests_with_branches.md
+    day: weekend
+    type: lesson
+    repo: shared-full-stack
+  - title: Pull Requests with Forks
+    filename: pull_requests_with_forks.md
+    day: weekend
+    type: lesson
+    repo: shared-full-stack
+  - title: "Ranking Internship Companies"
+    filename: 2_classwork_ranking_internship_companies.md
+    day: thursday
+    type: exercise
+    repo: career-services-full-stack
+  - title: Team Week Presentations and Independent Project
+    filename: team_week_presentations_and_code_review.md
+    day: thursday
+    type: lesson
+    repo: shared-full-stack

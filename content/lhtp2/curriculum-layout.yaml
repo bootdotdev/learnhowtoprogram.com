@@ -1,0 +1,137 @@
+# Top-level curriculum layout file for use with Docusaurus
+# Indentation is critical in YAML files
+
+tracks:
+  - name: workshops
+    course_layouts:
+      - repo: workshops
+        directory: layouts
+        filename: workshops.yaml
+        root: true
+  - name: full-time
+    course_layouts:
+      - repo: pre-work-full-stack
+        directory: layouts
+        filename: pre-work.yaml
+      - repo: DEI-full-stack
+        directory: layouts
+        filename: diversity-equity-and-inclusion.yaml
+      - repo: career-services-full-stack
+        directory: layouts/journaling
+        filename: journaling-curriculum.yaml
+      - repo: career-services-full-stack
+        directory: layouts/jobs
+        filename: career-services.yaml
+      - repo: intro-full-stack
+        directory: layouts/ft
+        filename: introduction-to-programming.yaml
+      - repo: javascript-full-stack
+        directory: layouts/ft
+        filename: intermediate-javascript.yaml
+      - repo: react-full-stack
+        directory: layouts/ft
+        filename: react.yaml
+      - repo: c-sharp-full-stack
+        directory: layouts/ft
+        filename: c-and-net.yaml
+      - repo: capstone
+        directory: layouts/ft
+        filename: capstone.yaml
+  - name: part-time
+    course_layouts:
+      - repo: pre-work-full-stack
+        directory: layouts
+        filename: pre-work.yaml
+      - repo: DEI-full-stack
+        directory: layouts
+        filename: diversity-equity-and-inclusion.yaml
+      - repo: career-services-full-stack
+        directory: layouts/journaling
+        filename: journaling-curriculum.yaml
+      - repo: career-services-full-stack
+        directory: layouts/jobs
+        filename: career-services.yaml
+      - repo: intro-full-stack
+        directory: layouts/pt
+        filename: introduction-to-programming.yaml
+      - repo: javascript-full-stack
+        directory: layouts/pt
+        filename: intermediate-javascript.yaml
+      - repo: react-full-stack
+        directory: layouts/pt
+        filename: react.yaml
+      - repo: c-sharp-full-stack
+        directory: layouts/pt
+        filename: c-and-net.yaml
+  - name: full-time-pre-october
+    course_layouts:
+      - repo: pre-work-full-stack
+        directory: layouts
+        filename: pre-work.yaml
+      - repo: DEI-full-stack
+        directory: layouts
+        filename: diversity-equity-and-inclusion.yaml
+      - repo: career-services-full-stack
+        directory: layouts/journaling
+        filename: journaling-curriculum.yaml
+      - repo: career-services-full-stack
+        directory: layouts/jobs
+        filename: career-services.yaml
+      - repo: intro-full-stack
+        directory: layouts/ft_old
+        filename: introduction-to-programming.yaml
+      - repo: javascript-full-stack
+        directory: layouts/ft_old
+        filename: intermediate-javascript.yaml
+      - repo: c-sharp-full-stack
+        directory: layouts/ft_old
+        filename: c-and-net.yaml
+      - repo: react-full-stack
+        directory: layouts/ft_old
+        filename: react.yaml
+  - name: part-time-evening
+    course_layouts:
+      - repo: pre-work-full-stack
+        directory: layouts
+        filename: pre-work.yaml
+      - repo: DEI-full-stack
+        directory: layouts
+        filename: diversity-equity-and-inclusion.yaml
+      - repo: career-services-full-stack
+        directory: layouts/journaling
+        filename: journaling-curriculum.yaml
+      - repo: career-services-full-stack
+        directory: layouts/jobs
+        filename: career-services.yaml
+      - repo: intro-full-stack
+        directory: layouts/pt_old
+        filename: introduction-to-programming.yaml
+      - repo: javascript-full-stack
+        directory: layouts/pt_old
+        filename: intermediate-javascript.yaml
+      - repo: c-sharp-full-stack
+        directory: layouts/pt_old
+        filename: c-and-net.yaml
+      - repo: react-full-stack
+        directory: layouts/pt_old
+        filename: react.yaml
+  - name: fidgetech
+    course_layouts:
+      - repo: fidgetech-pre-work
+        directory: layouts
+        filename: fidgetech-pre-work.yaml
+      - repo: fidgetech-1-introduction-to-programming
+        directory: layouts
+        filename: fidgetech-1-introduction-to-programming.yaml
+      - repo: fidgetech-2-intermediate-javascript
+        directory: layouts
+        filename: fidgetech-2-intermediate-javascript.yaml
+      - repo: fidgetech-3-c-and-net
+        directory: layouts
+        filename: fidgetech-3-c-and-net.yaml
+      - repo: fidgetech-4-react
+        directory: layouts
+        filename: fidgetech-4-react.yaml
+      - repo: fidgetech-workshops
+        directory: layouts
+        filename: fidgetech-workshop.yaml

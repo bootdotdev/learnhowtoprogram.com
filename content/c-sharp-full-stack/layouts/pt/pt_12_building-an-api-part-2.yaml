@@ -1,0 +1,25 @@
+section: Building an API Part 2
+order: 17
+repo: c-sharp-full-stack
+directory: 17_building-an-api-part-2
+lessons:
+  - title: Communicating With An API - Part 1
+    filename: 3a_classwork_communicating_with_an_api.md
+    day: monday
+    type: exercise
+  - title: Communicating With An API - Part 2
+    filename: 3a_classwork_communicating_with_an_api.md
+    day: tuesday
+    type: exercise
+  - title: Communicating With An API - Part 3
+    filename: 3a_classwork_communicating_with_an_api.md
+    day: wednesday
+    type: exercise
+  - title: Weekly Technical Interview Prep
+    filename: 4b_weekly_technical_interview_prep_week_6.md
+    day: thursday
+    type: lesson
+  - title: Basic Web Applications Independent Project
+    filename: 5a_building_an_api_independent_project.md
+    day: friday
+    type: exercise

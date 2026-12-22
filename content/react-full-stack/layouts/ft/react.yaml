@@ -1,0 +1,10 @@
+title: React
+show_weeks_and_days: true
+homepage: index.md
+sections:
+  - ft_1_functional-programming-with-javascript.yaml
+  - ft_2_react-fundamentals.yaml
+  - ft_3_react-with-redux.yaml
+  - ft_4_react-with-nosql.yaml
+  - ft_5_react-with-apis.yaml
+  - ft_6_team-week.yaml
