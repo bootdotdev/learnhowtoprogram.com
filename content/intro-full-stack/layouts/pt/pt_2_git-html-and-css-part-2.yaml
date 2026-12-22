@@ -1,0 +1,161 @@
+section: Git, HTML, and CSS Part 2
+order: 2
+repo: intro-full-stack
+directory: 2_git-html-and-css-part-2
+lessons:
+  - title: Monday Schedule and Expectations
+    filename: 4a_remote_expectations_wk2_monday.md
+    day: monday
+    type: lesson
+  - title: 'Journal #1 Discussion'
+    filename: 1_week_one_journal_discussion_classwork.md
+    day: monday
+    type: exercise
+    repo: career-services-full-stack
+  - title: Markdown
+    filename: 1fa_markdown.md
+    day: monday
+    type: lesson
+  - title: Writing a README
+    filename: 1o_homework_readmes.md
+    day: monday
+    type: lesson
+  - title: 'Practice: Markdown by writing READMEs'
+    filename: 2a_classwork_practice_readmes.md
+    day: monday
+    type: exercise
+  - title: GitHub Pages
+    filename: 2e_github_pages.md
+    day: monday
+    type: lesson
+  - title: 'Practice: GitHub Pages'
+    filename: 2f_classwork_practice_github_pages.md
+    day: monday
+    type: exercise
+  - title: Styling with Classes and Ids
+    filename: 3a_styling_with_classes.md
+    day: monday
+    type: lesson
+  - title: 'Practice: Styling with Classes and Ids'
+    filename: 3b_classwork_practice_styling_with_classes.md
+    day: monday
+    type: exercise
+  - title: HTML Divs and Spans, and CSS Sizing Units
+    filename: 3c_divs_and_spans.md
+    day: monday
+    type: lesson
+  - title: 'Practice: HTML Divs and Spans, and CSS Sizing Units'
+    filename: 3d_classwork_practice_divs_and_spans.md
+    day: monday
+    type: exercise
+  - title: Tuesday Schedule and Expectations
+    filename: 5a_remote_expectations_wk2_tuesday.md
+    day: tuesday
+    type: lesson
+  - title: Using Floats
+    filename: 3e_using_floats.md
+    day: tuesday
+    type: lesson
+  - title: 'Practice: Using Floats'
+    filename: 3f_classwork_practice_using_floats.md
+    day: tuesday
+    type: exercise
+  - title: Box Model
+    filename: 3g_box_model.md
+    day: tuesday
+    type: lesson
+  - title: 'Practice: Box Model'
+    filename: 3h_classwork_practice_box_model.md
+    day: tuesday
+    type: exercise
+  - title: Centering Elements and Images
+    filename: 3ha_centering_elements_and_images.md
+    day: tuesday
+    type: lesson
+  - title: 'Homework: Preparing for Your First Code Review'
+    filename: 4l_preparing_for_your_first_code_review.md
+    day: tuesday
+    type: lesson
+  - title: 'Homework: Git Expectations for Independent Projects'
+    filename: 1db_git_expectations_for_independent_projs.md
+    day: tuesday
+    type: lesson
+  - title: Wednesday Schedule and Expectations
+    filename: 6a_remote_expectations_wk2_wednesday.md
+    day: wednesday
+    type: lesson
+  - title: Cascading
+    filename: 3i_cascading.md
+    day: wednesday
+    type: lesson
+  - title: 'Practice: Cascading'
+    filename: 3j_classwork_practice_cascading.md
+    day: wednesday
+    type: exercise
+  - title: 'Video Recap: Core CSS Concepts and Debugging'
+    filename: 3n_recap_on_core_css_concepts_and_debugging.md
+    day: wednesday
+    type: lesson
+  - title: CSS Media Queries and Responsive Design
+    filename: 3l_media_queries_and_responsive_design.md
+    day: wednesday
+    type: lesson
+  - title: 'Practice: CSS Media Queries and Responsive Design'
+    filename: 3m_classwork_practice_media_queries_and_responsive_design.md
+    day: wednesday
+    type: exercise
+  - title: 'Homework: Weekend Homework and Preparing for the Next Section'
+    filename: 4k_homework_and_preparing_for_next_section.md
+    day: wednesday
+    type: lesson
+  - title: 'Homework: Researching Online and Helpful Resources'
+    filename: 3hb_researching_online_and_helpful_resources.md
+    day: wednesday
+    type: lesson
+  - title: Thursday Schedule and Expectations
+    filename: 7a_remote_expectations_wk2_thursday.md
+    day: thursday
+    type: lesson
+  - title: Introduction to Bootstrap and Front-End Frameworks
+    filename: 4b_introduction_to_bootstrap.md
+    day: thursday
+    type: lesson
+  - title: Downloading and Installing Bootstrap
+    filename: 4c_bootstrap_downloading_and_installing.md
+    day: thursday
+    type: lesson
+  - title: Bootstrap Basic Elements
+    filename: 4d_bootstrap_basic_elements.md
+    day: thursday
+    type: lesson
+  - title: 'Bootstrap: Navigating Documentation'
+    filename: 4i_bootstrap_navigating_documentation.md
+    day: thursday
+    type: lesson
+  - title:  'Goal Setting & Career Services Overview - Part 1'
+    filename: 1_week_1_goal_setting_and_career_services_overview_part_1.md
+    day: thursday
+    type: exercise
+    repo: career-services-full-stack
+  - title:  'Goal Setting & Career Services Overview - Part 2'
+    filename: 1_week_1_goal_setting_and_career_services_overview_part_2.md
+    day: thursday
+    type: exercise
+    repo: career-services-full-stack
+  - title:  'Career Exploration'
+    filename: 1_week_1_career_exploration.md
+    day: thursday
+    type: exercise
+    repo: career-services-full-stack        
+  - title: 'Optional Practice: Recreate a Site with Bootstrap'
+    filename: 4j_classwork_practice_recreate_a_site_with_bootstrap.md
+    day: thursday
+    type: exercise
+  - title: 'Optional: VS Code with HTML'
+    filename: 4m_html_with_vscode.md
+    day: thursday
+    type: lesson
+  - title: Git, HTML, and CSS Independent Project
+    filename: 5a_classwork_git_html_and_css_independent_project.md
+    day: friday
+    type: exercise

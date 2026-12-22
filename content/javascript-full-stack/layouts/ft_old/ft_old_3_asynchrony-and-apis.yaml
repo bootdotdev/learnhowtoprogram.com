@@ -1,0 +1,143 @@
+section: Asynchrony and APIs
+order: 4
+repo: javascript-full-stack
+directory: 5_asynchrony-and-apis
+lessons:
+  - title: Asynchrony and APIs in JavaScript Objectives
+    filename: 0a_asynchrony_in_javascript_objectives.md
+    day: weekend
+    type: lesson
+  - title: Asynchrony in JavaScript
+    filename: 0b_asynchrony_in_javascript.md
+    day: weekend
+    type: lesson
+  - title: Introduction to APIs
+    filename: 0c_introduction_to_apis.md
+    day: weekend
+    type: lesson
+  - title: API Documentation and Keys
+    filename: 0d_api_documentation_and_keys.md
+    day: weekend
+    type: lesson
+  - title: Testing API Calls with Postman
+    filename: 0e_testing_api_calls_with_postman.md
+    day: weekend
+    type: lesson
+  - title: Parsing JSON
+    filename: 0f_parsing_json.md
+    day: weekend
+    type: lesson
+  - title: Making API Calls with JavaScript
+    filename: 0g_making_api_calls_with_javascript.md
+    day: weekend
+    type: lesson
+  - title: Protecting API Keys
+    filename: 0h_managing_api_keys.md
+    day: weekend
+    type: lesson
+  - title: Exception Handling for API Calls
+    filename: 0i_XHR_exception_handling.md
+    day: weekend
+    type: lesson
+  - title: The DevTools Network Tab
+    filename: 0j_devtools_network_tab.md
+    day: weekend
+    type: lesson
+  - title: 'Homework: JavaScript Exception Handling with try...catch'
+    filename: 0k_exception_handling_in_javascript.md
+    day: weekend
+    type: lesson
+  - title: 'Team Week: Project Pitch'
+    filename: team_week_project_pitch.md
+    day: weekend
+    type: lesson
+    repo: shared-full-stack
+  - title: 'Journal #6'
+    filename: 1_week_six_journal_prompt.md
+    day: weekend
+    type: lesson
+    repo: career-services-full-stack
+  - title: Prior Course Section Survey
+    filename: course_section_survey.md
+    day: tuesday
+    type: lesson
+    repo: pre-work-full-stack
+  - title: 'Journal #6 Discussion'
+    filename: 2_week_six_journal_discussion_classwork.md
+    day: tuesday
+    type: exercise
+    repo: career-services-full-stack
+  - title: OpenWeather API, Giphy API
+    filename: 1a_classwork_open_weather_giphy_api.md
+    day: tuesday
+    type: exercise
+  - title: Tools for Handling Async Code
+    filename: 1b_tools_for_handling_async_code.md
+    day: tuesday
+    type: lesson
+  - title: Introduction to Promises
+    filename: 1c_introduction_to_promises.md
+    day: tuesday
+    type: lesson
+  - title: Promises with API Calls
+    filename: 1d_promises_with_api_calls.md
+    day: tuesday
+    type: lesson
+  - title: Static Methods and Properties
+    filename: 1e_static_methods_and_properties.md
+    day: tuesday
+    type: lesson
+  - title: Separating Promise Logic
+    filename: 1f_separating_promise_logic.md
+    day: tuesday
+    type: lesson
+  - title: SOP and CORS
+    filename: 1g_cors.md
+    day: tuesday
+    type: lesson
+  - title: Speaking Up
+    filename: 5_speaking_up.md
+    day: tuesday
+    type: lesson
+    repo: DEI-full-stack
+  - title: Fetch API
+    filename: 2b_using_fetch.md
+    day: tuesday
+    type: lesson
+  - title: Async and Await
+    filename: 2c_async_and_await.md
+    day: tuesday
+    type: lesson
+  - title: 'Further Exploration: IIFEs'
+    filename: 2d_further_exploration_iifes.md
+    day: tuesday
+    type: lesson
+  - title: Bike Index, Cryptocurrency Analytics App, API of Choice (Two-Day Project) - Part 1
+    filename: 3a_classwork_martian_weather_bike_index_two_day_project.md
+    day: wednesday
+    type: exercise
+  - title: 'Further Exploration: Chaining Promises'
+    filename: 3b_further_exploration_chaining_promises.md
+    day: wednesday
+    type: lesson
+  - title: Pull Requests and Submitting Great Work
+    filename: 3c_pull_requests_and_submitting_great_work.md
+    day: wednesday
+    type: lesson
+  - title: Sprucing Up Your GitHub
+    filename: sprucing-up-your-github.md
+    day: wednesday
+    type: lesson
+    repo: career-services-full-stack
+  - title: Bike Index, Cryptocurrency Analytics App, API of Choice (Two-Day Project) - Part 2
+    filename: 3a_classwork_martian_weather_bike_index_two_day_project_2.md
+    day: thursday
+    type: exercise
+  - title: 'Whiteboarding Practice: Asynchrony'
+    filename: 4a_classwork_whiteboarding_practice_asynchrony.md
+    day: thursday
+    type: exercise
+  - title: Asynchrony and APIs Independent Project
+    filename: 5a_classwork_asynchrony_and_apis_independent_project.md
+    day: friday
+    type: exercise

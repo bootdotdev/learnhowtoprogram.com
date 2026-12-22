@@ -1,0 +1,7 @@
+title: Career Services
+show_weeks_and_days: false
+homepage: index-career-services.md
+sections:
+  - ft_0_internship-process.yaml
+  - ft_1_applying-for-internships-and-jobs.yaml
+  - ft_2_preparing-for-job-interviews.yaml

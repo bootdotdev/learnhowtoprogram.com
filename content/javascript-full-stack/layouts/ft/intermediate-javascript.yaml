@@ -1,0 +1,8 @@
+title: Intermediate JavaScript
+show_weeks_and_days: true
+homepage: index.md
+sections:
+  - ft_0_setting-up-javascript.yaml
+  - ft_1_object-oriented-javascript.yaml
+  - ft_2_test-driven-development-and-environments-with-javascript.yaml
+  - ft_3_asynchrony-and-apis.yaml
