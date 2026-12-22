@@ -1,0 +1,33 @@
+baseURL = "https://www.learnhowtoprogram.com/"
+title = "Learn How to Program"
+languageCode = "en-us"
+disableKinds = ["taxonomy", "term", "rss"]
+enableRobotsTXT = true
+enableGitInfo = false
+
+[params]
+  track = "full-time"
+  description = "A free, open curriculum for learning to program: web fundamentals, JavaScript, React, C# and .NET."
+
+[markup.goldmark.renderer]
+  unsafe = true
+[markup.goldmark.extensions.typographer]
+  disable = true
+[markup.goldmark.parser]
+  autoHeadingIDType = "github"
+[markup.highlight]
+  noClasses = false
+
+[sitemap]
+  changefreq = "monthly"
+
+[[module.mounts]]
+  source = "content"
+  target = "content"
+[[module.mounts]]
+  source = "assets"
+  target = "assets"
+[[module.mounts]]
+  source = "../content"
+  target = "assets/curriculum"
+  excludeFiles = ["**/*.js"]

@@ -1,0 +1,15 @@
+{{ define "sidebar" }}{{ if .Params.course }}{{ partial "course-nav.html" . }}{{ end }}{{ end }}
+{{ define "main" }}
+<article>
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+</article>
+{{- if eq .Params.role "lesson" }}
+{{- $siblings := where (where site.RegularPages "Params.role" "lesson") "Params.course" .Params.course }}
+{{- $siblings = $siblings.ByWeight }}
+<nav class="pager" aria-label="Lessons">
+  {{- with $siblings.Prev . }}<a rel="prev" href="{{ .RelPermalink | strings.TrimSuffix "/" }}">← {{ .Title }}</a>{{ else }}<span></span>{{ end }}
+  {{- with $siblings.Next . }}<a rel="next" href="{{ .RelPermalink | strings.TrimSuffix "/" }}">{{ .Title }} →</a>{{ end }}
+</nav>
+{{- end }}
+{{ end }}

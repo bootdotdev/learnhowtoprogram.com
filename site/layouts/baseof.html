@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {{- $canonical := strings.TrimSuffix "/" .Permalink }}
+    {{- if .IsHome }}{{ $canonical = .Permalink }}{{ end }}
+    {{- $description := partial "description.html" . }}
+    <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+    <meta name="description" content="{{ $description }}">
+    <link rel="canonical" href="{{ $canonical }}">
+    <meta property="og:title" content="{{ .Title }}">
+    <meta property="og:description" content="{{ $description }}">
+    <meta property="og:url" content="{{ $canonical }}">
+    <meta property="og:type" content="{{ if eq .Params.role "lesson" }}article{{ else }}website{{ end }}">
+    <meta property="og:site_name" content="{{ site.Title }}">
+    <link rel="icon" href="/favicon.ico">
+    {{- with resources.Get "css/main.css" | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}">
+    {{- end }}
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">Learn How to Program</a>
+      <nav aria-label="Main">
+        <a href="/tracks">Courses</a>
+        <a href="/student-handbook">About</a>
+      </nav>
+    </header>
+    <div class="layout">
+      {{ block "sidebar" . }}{{ end }}
+      <main>
+        {{ block "main" . }}{{ end }}
+      </main>
+    </div>
+    <footer class="site-footer">
+      <p>
+        Learn How to Program is a free curriculum originally written by Epicodus and now maintained by
+        <a href="https://www.boot.dev">Boot.dev</a>.
+      </p>
+      <p>Content is licensed under the <a href="/license">GNU GPL v3 or later</a>.</p>
+    </footer>
+  </body>
+</html>
