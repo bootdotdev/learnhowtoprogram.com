@@ -2,6 +2,7 @@
 <article>
   <h1>{{ .Title }}</h1>
   {{ .Content }}
+  {{ partial "bootdev-note.html" . }}
   {{ partial "course-list.html" . }}
 </article>
 {{ end }}

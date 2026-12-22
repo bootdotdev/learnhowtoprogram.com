@@ -214,3 +214,32 @@ blockquote {
   --pagefind-ui-border: var(--line);
   --pagefind-ui-tag: var(--code-bg);
 }
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.4rem 0;
+}
+.site-header nav a.cta {
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  background: #ffb224;
+  color: #1c1e21;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.site-header nav a.cta:hover,
+.site-header nav a.cta:focus-visible {
+  background: #ffc857;
+}
+.bootdev-note {
+  margin: 1rem 0 1.5rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--line);
+  border-left: 4px solid #ffb224;
+  border-radius: 6px;
+  background: var(--code-bg);
+  font-size: 0.95rem;
+}

@@ -1,0 +1,86 @@
+# Topic-matched links to Boot.dev, shown as a note at the top of a page.
+# `path` is a page path. With `lessons: true` the note also appears on every
+# page below that path. The longest matching path wins.
+- path: /
+  text: Want an interactive version, with coding exercises that run in your browser? Boot.dev teaches [back-end development in Python, Go and TypeScript](https://www.boot.dev/paths/backend) from scratch.
+- path: /tracks
+  text: These courses are text lessons. If you would rather write code in the browser as you go, Boot.dev has a full [back-end developer path](https://www.boot.dev/paths/backend) and a list of [every course](https://www.boot.dev/courses).
+
+- path: /pre-work
+  text: New to programming? Boot.dev's [Learn to Code in Python](https://www.boot.dev/courses/learn-python-beginners) course starts from zero, and its guide on [how to learn to code](https://www.boot.dev/blog/education/how-to-learn-to-code) covers how to study.
+- path: /pre-work/getting-started-with-intro-to-programming
+  lessons: true
+  text: For hands-on terminal practice, try Boot.dev's [Learn Linux](https://www.boot.dev/courses/learn-linux) course, which teaches the command line in a real shell.
+
+- path: /introduction-to-programming
+  text: Prefer to practise as you read? Boot.dev's [Learn JavaScript](https://www.boot.dev/courses/learn-javascript) course covers the same fundamentals with exercises you run in the browser, and [Learn Git](https://www.boot.dev/courses/learn-git) covers version control.
+- path: /introduction-to-programming/git-html-and-css
+  lessons: true
+  text: To go deeper on version control, Boot.dev's [Learn Git](https://www.boot.dev/courses/learn-git) course has you practise branching, merging and rebasing in a real repository.
+- path: /introduction-to-programming/javascript-and-web-browsers
+  lessons: true
+  text: Boot.dev's [Learn JavaScript](https://www.boot.dev/courses/learn-javascript) course teaches the language itself with interactive exercises.
+- path: /introduction-to-programming/arrays-and-looping
+  lessons: true
+  text: For more practice with loops, arrays and objects, see Boot.dev's interactive [JavaScript course](https://www.boot.dev/courses/learn-javascript).
+
+- path: /intermediate-javascript
+  text: Ready for typed JavaScript? Boot.dev's [Learn TypeScript](https://www.boot.dev/courses/learn-typescript) course is the natural next step, followed by [HTTP servers in TypeScript](https://www.boot.dev/courses/learn-http-servers-typescript).
+- path: /intermediate-javascript/asynchrony-and-apis
+  lessons: true
+  text: Boot.dev's [Learn HTTP Clients in TypeScript](https://www.boot.dev/courses/learn-http-clients-typescript) course covers promises, fetch and calling web APIs with graded exercises.
+- path: /intermediate-javascript/test-driven-development-and-environments-with-javascript
+  lessons: true
+  text: Related reading from Boot.dev, on [writing good unit tests](https://www.boot.dev/blog/backend/writing-good-unit-tests-dont-mock-database-connections) without mocking everything.
+- path: /intermediate-javascript/object-oriented-javascript
+  lessons: true
+  text: For a full course on classes, encapsulation and inheritance, see Boot.dev's [Learn Object Oriented Programming](https://www.boot.dev/courses/learn-object-oriented-programming-python).
+
+- path: /react
+  text: A React app needs something to talk to. Boot.dev explains [what back end a React app needs](https://www.boot.dev/blog/backend/backend-for-react) and teaches you to build one in [Learn HTTP Servers in TypeScript](https://www.boot.dev/courses/learn-http-servers-typescript).
+- path: /react/functional-programming-with-javascript
+  lessons: true
+  text: Boot.dev has a whole course on this topic. [Learn Functional Programming](https://www.boot.dev/courses/learn-functional-programming-python) covers pure functions, closures, currying and recursion.
+
+- path: /c-and-net
+  text: Building web back ends? Boot.dev's [back-end developer path](https://www.boot.dev/paths/backend) covers the same ground (HTTP servers, SQL, authentication) in Python, Go and TypeScript.
+- path: /c-and-net/database-basics
+  lessons: true
+  text: To practise queries interactively, Boot.dev's [Learn SQL](https://www.boot.dev/courses/learn-sql) course runs every exercise against a real database.
+- path: /c-and-net/many-to-many-relationships
+  lessons: true
+  text: Joins and many-to-many tables are covered with runnable exercises in Boot.dev's [SQL course](https://www.boot.dev/courses/learn-sql).
+- path: /c-and-net/building-an-api
+  lessons: true
+  text: Boot.dev's [Learn HTTP Servers in Go](https://www.boot.dev/courses/learn-http-servers-golang) course walks through building and securing a JSON API from scratch.
+- path: /c-and-net/authentication-with-identity
+  lessons: true
+  text: For the ideas behind logins, hashing and tokens, see Boot.dev's [Learn Web Security](https://www.boot.dev/courses/learn-web-security-typescript) course.
+
+- path: /capstone
+  text: Planning your own project? Boot.dev's [capstone project course](https://www.boot.dev/courses/build-capstone-project) guides you through scoping and shipping one, and [Learn Data Structures and Algorithms](https://www.boot.dev/courses/learn-data-structures-and-algorithms-python) covers the computer science in these lessons.
+- path: /capstone/capstone-week-1
+  lessons: true
+  text: Boot.dev's [Learn Data Structures and Algorithms](https://www.boot.dev/courses/learn-data-structures-and-algorithms-python) course has you implement these structures yourself.
+
+- path: /career-services
+  text: Boot.dev's [Learn to Find a Job](https://www.boot.dev/courses/learn-job-search) course covers resumes, networking and interviews for people looking for their first programming job.
+
+- path: /javascript
+  text: This course is archived. For a current, interactive one, see Boot.dev's [Learn JavaScript](https://www.boot.dev/courses/learn-javascript) and [Learn TypeScript](https://www.boot.dev/courses/learn-typescript) courses.
+- path: /css
+  text: This course is archived. If you are deciding what to learn next, Boot.dev explains the [difference between front-end and back-end development](https://www.boot.dev/blog/backend/frontend-vs-backend-meaning).
+- path: /php
+  text: This course is archived. To learn server-side programming with current tools, see Boot.dev's [back-end developer path](https://www.boot.dev/paths/backend) and its [Learn SQL](https://www.boot.dev/courses/learn-sql) course.
+- path: /java
+  text: This course is archived. Boot.dev teaches the same object-oriented ideas in [Learn Object Oriented Programming](https://www.boot.dev/courses/learn-object-oriented-programming-python), and statically typed back-end code in [Learn Go](https://www.boot.dev/courses/learn-golang).
+- path: /android
+  text: This course is archived. Mobile apps need a server behind them, and Boot.dev teaches how to build one in [Learn HTTP Servers in Go](https://www.boot.dev/courses/learn-http-servers-golang).
+- path: /ruby
+  text: This course is archived. For a current beginner course in a similar, readable language, see Boot.dev's [Learn to Code in Python](https://www.boot.dev/courses/learn-python-beginners).
+- path: /ruby-and-rails
+  text: This course is archived. Boot.dev's [back-end developer path](https://www.boot.dev/paths/backend) teaches web servers, databases and deployment with current tools.
+- path: /rails
+  text: This course is archived. To build web APIs with current tools, see Boot.dev's [Learn HTTP Servers in TypeScript](https://www.boot.dev/courses/learn-http-servers-typescript).
+- path: /ruby-and-rails-part-time
+  text: This course is archived. Boot.dev's [back-end path](https://www.boot.dev/paths/backend) is a current, self-paced alternative.
