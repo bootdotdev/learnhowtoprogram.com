@@ -1,6 +1,6 @@
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  {{- range where site.Pages "Kind" "in" (slice "home" "page") }}
-  <url><loc>{{ if .IsHome }}{{ .Permalink }}{{ else }}{{ strings.TrimSuffix "/" .Permalink }}{{ end }}</loc></url>
+  {{- range where (where site.Pages "Kind" "in" (slice "home" "page")) "Params.sitemapExclude" "ne" true }}
+  <url><loc>{{ if .IsHome }}{{ site.BaseURL }}{{ else }}{{ strings.TrimSuffix ".html" .Permalink }}{{ end }}</loc></url>
   {{- end }}
 </urlset>

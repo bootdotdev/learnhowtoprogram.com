@@ -12,9 +12,12 @@ PUBLIC = os.path.join(ROOT, "site", "public")
 
 built = set()
 for d, _, files in os.walk(PUBLIC):
-    if "index.html" in files:
-        built.add("/" + os.path.relpath(d, PUBLIC).replace(os.sep, "/").strip("."))
-built = {p.rstrip("/") or "/" for p in built}
+    for name in files:
+        if not name.endswith(".html") or name == "404.html":
+            continue
+        rel = os.path.relpath(os.path.join(d, name), PUBLIC).replace(os.sep, "/")
+        built.add("/" + rel[: -len(".html")])
+built = {"/" if p == "/index" else p for p in built}
 
 live = set()
 with open(os.path.join(ROOT, "data", "live-urls.tsv")) as f:
