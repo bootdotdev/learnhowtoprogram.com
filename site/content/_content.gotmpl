@@ -1,0 +1,72 @@
+{{/*
+  Builds every course, section and lesson page from the curriculum layout YAML
+  in /content (mounted at assets/curriculum). Slugs must match the old
+  Docusaurus build exactly, which derived them from lesson titles:
+  see titleToId in github.com/epicodus/lhtp/scripts/utils.mjs.
+*/}}
+{{ $track := site.Params.track }}
+{{ $top := resources.Get "curriculum/lhtp2/curriculum-layout.yaml" | transform.Unmarshal }}
+{{ $courseWeight := 0 }}
+{{ range where $top.tracks "name" $track }}
+  {{ range .course_layouts }}
+    {{ $courseWeight = add $courseWeight 1 }}
+    {{ $layoutDir := printf "curriculum/%s/%s" .repo .directory }}
+    {{ $courseRepo := .repo }}
+    {{ $course := resources.Get (printf "%s/%s" $layoutDir .filename) | transform.Unmarshal }}
+    {{ $courseID := partial "title-to-id.html" $course.title }}
+
+    {{ with resources.Get (printf "curriculum/%s/%s" $courseRepo $course.homepage) }}
+      {{ $body := replaceRE `(?s)\A---\n.*?\n---\n` "" .Content }}
+      {{ $.AddPage (dict
+        "path" $courseID
+        "title" $course.title
+        "url" (printf "/%s" $courseID)
+        "weight" $courseWeight
+        "content" (dict "mediaType" "text/markdown" "value" (partial "fix-markdown.html" $body))
+        "params" (dict "role" "course" "course" $courseID "courseTitle" $course.title)
+      ) }}
+    {{ end }}
+
+    {{ $sectionWeight := 0 }}
+    {{ range $course.sections }}
+      {{ $sectionWeight = add $sectionWeight 1 }}
+      {{ $section := resources.Get (printf "%s/%s" $layoutDir .) | transform.Unmarshal }}
+      {{ $sectionID := replaceRE `^[0-9]+[-_. ]+` "" $section.directory }}
+      {{ $seen := newScratch }}
+      {{ $lessonWeight := 0 }}
+      {{ range $section.lessons }}
+        {{ $lessonWeight = add $lessonWeight 1 }}
+        {{ $repo := .repo | default $section.repo }}
+        {{ $stem := index (split .filename ".") 0 }}
+        {{ $seen.Add $stem 1 }}
+        {{ $title := .title }}
+        {{ with $seen.Get $stem }}{{ if gt . 1 }}{{ $title = printf "%s (day %d)" $title . }}{{ end }}{{ end }}
+        {{ $lessonID := partial "title-to-id.html" $title }}
+        {{ $icon := cond (eq .type "lesson") "📓" "✏️" }}
+        {{ $source := printf "curriculum/%s/%s" $repo .filename }}
+        {{ $day := .day }}
+        {{ $file := .filename }}
+        {{ with resources.Get $source }}
+          {{ $.AddPage (dict
+            "path" (printf "%s/%s/%s" $courseID $sectionID $lessonID)
+            "title" (printf "%s %s" $icon $title)
+            "url" (printf "/%s/%s/%s" $courseID $sectionID $lessonID)
+            "weight" (add (mul $courseWeight 1000000) (add (mul $sectionWeight 1000) $lessonWeight))
+            "content" (dict "mediaType" "text/markdown" "value" (partial "fix-markdown.html" .Content))
+            "params" (dict
+              "role" "lesson"
+              "course" $courseID
+              "courseTitle" $course.title
+              "section" $sectionID
+              "sectionTitle" $section.section
+              "day" $day
+              "source" (printf "%s/%s" $repo $file)
+            )
+          ) }}
+        {{ else }}
+          {{ warnf "missing lesson source %s" $source }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}

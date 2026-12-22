@@ -1,0 +1,7 @@
+<ul class="course-list">
+  {{- range (where site.RegularPages "Params.role" "course").ByWeight }}
+  {{- $course := .Params.course }}
+  {{- $count := len (where (where site.RegularPages "Params.role" "lesson") "Params.course" $course) }}
+  <li><a href="/{{ $course }}">{{ .Title }}</a> <span>{{ $count }} lessons</span></li>
+  {{- end }}
+</ul>
