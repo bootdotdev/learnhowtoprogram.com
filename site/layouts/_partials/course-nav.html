@@ -2,12 +2,15 @@
 {{- $lessons := where (where site.RegularPages "Params.role" "lesson") "Params.course" .Params.course -}}
 <nav class="sidebar" aria-label="Course">
   <a class="course-title" href="/{{ .Params.course }}">{{ .Params.courseTitle }}</a>
-  {{- range $lessons.GroupByParam "section" }}
-  {{- $first := index .Pages 0 }}
-  <details{{ if eq $page.Params.section .Key }} open{{ end }}>
+  {{- $sections := slice }}
+  {{- range $lessons.ByWeight }}{{ if not (in $sections .Params.section) }}{{ $sections = $sections | append .Params.section }}{{ end }}{{ end }}
+  {{- range $sections }}
+  {{- $pages := (where $lessons "Params.section" .).ByWeight }}
+  {{- $first := index $pages 0 }}
+  <details{{ if eq $page.Params.section . }} open{{ end }}>
     <summary>{{ $first.Params.sectionTitle }}</summary>
     <ul>
-      {{- range .Pages.ByWeight }}
+      {{- range $pages }}
       <li><a href="{{ .RelPermalink | strings.TrimSuffix ".html" }}"{{ if eq . $page }} aria-current="page"{{ end }}>{{ .Title }}</a></li>
       {{- end }}
     </ul>
