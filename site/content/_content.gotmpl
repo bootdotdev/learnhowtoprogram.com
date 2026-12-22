@@ -20,7 +20,7 @@
       {{ $.AddPage (dict
         "path" $courseID
         "title" $course.title
-        "url" (printf "/%s" $courseID)
+        "url" (printf "/%s.html" $courseID)
         "weight" $courseWeight
         "content" (dict "mediaType" "text/markdown" "value" (partial "fix-markdown.html" $body))
         "params" (dict "role" "course" "course" $courseID "courseTitle" $course.title)
@@ -50,7 +50,7 @@
           {{ $.AddPage (dict
             "path" (printf "%s/%s/%s" $courseID $sectionID $lessonID)
             "title" (printf "%s %s" $icon $title)
-            "url" (printf "/%s/%s/%s" $courseID $sectionID $lessonID)
+            "url" (printf "/%s/%s/%s.html" $courseID $sectionID $lessonID)
             "weight" (add (mul $courseWeight 1000000) (add (mul $sectionWeight 1000) $lessonWeight))
             "content" (dict "mediaType" "text/markdown" "value" (partial "fix-markdown.html" .Content))
             "params" (dict

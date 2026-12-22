@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    {{- $canonical := strings.TrimSuffix "/" .Permalink }}
-    {{- if .IsHome }}{{ $canonical = .Permalink }}{{ end }}
+    {{- $canonical := strings.TrimSuffix ".html" .Permalink }}
+    {{- if .IsHome }}{{ $canonical = site.BaseURL }}{{ end }}
     {{- $description := partial "description.html" . }}
     <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
     <meta name="description" content="{{ $description }}">
@@ -24,6 +24,7 @@
       <a class="brand" href="/">Learn How to Program</a>
       <nav aria-label="Main">
         <a href="/tracks">Courses</a>
+        <a href="/search">Search</a>
         <a href="/student-handbook">About</a>
       </nav>
     </header>

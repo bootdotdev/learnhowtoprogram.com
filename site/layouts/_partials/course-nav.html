@@ -8,7 +8,7 @@
     <summary>{{ $first.Params.sectionTitle }}</summary>
     <ul>
       {{- range .Pages.ByWeight }}
-      <li><a href="{{ .RelPermalink | strings.TrimSuffix "/" }}"{{ if eq . $page }} aria-current="page"{{ end }}>{{ .Title }}</a></li>
+      <li><a href="{{ .RelPermalink | strings.TrimSuffix ".html" }}"{{ if eq . $page }} aria-current="page"{{ end }}>{{ .Title }}</a></li>
       {{- end }}
     </ul>
   </details>
