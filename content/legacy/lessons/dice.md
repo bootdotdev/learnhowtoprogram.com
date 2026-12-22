@@ -1,0 +1,1 @@
+Create a `Die` class. You should be able to create a new die and specify the number of sides in an argument. When you call the `sides` method on your die, it should return the number of sides it has. When you call the `roll` method on your die, return a random integer number between 1 and the number of sides it has.

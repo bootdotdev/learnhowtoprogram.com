@@ -1,0 +1,11 @@
+# Fragments of external URLs that no longer resolve. Links to them are
+# unwrapped to plain text and images are dropped. See layouts/_partials/clean-html.html.
+- dropbox.com/s/j5ezzxct1lijcvw/
+- dropbox.com/s/c3kwhzkv359ne9m/
+- dropbox.com/s/5pee89vypyidxqe/
+- dropbox.com/s/55phx3ohyr9acmm/
+- dropbox.com/s/ct6l4kevtfnwtk3/
+- dropbox.com/s/ccjqilmik5emdis/
+- github.com/epicodus-lessons/Java-Prework-tree/
+- github.com/epicodus-lessons/android_myrestaurants_v2/tree/1.6_backend_web_services_with_okhttp_v2
+- github.com/epicodus/warmup-exercises

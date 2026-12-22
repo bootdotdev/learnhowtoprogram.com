@@ -1,0 +1,33 @@
+- [Java](/java)
+- Web Applications with Java
+
+&nbsp;
+
+-  Weekend [Web Applications with Java Objectives](/java/web-applications-with-java/web-applications-with-java-objectives)
+-  Weekend [Big Topic: POJOs, Static Variables and Methods](/java/web-applications-with-java/big-topic-pojos-static-variables-and-methods)
+-  Weekend Web Clients and Servers
+-  Weekend Uniform Resource Locator (URL)
+-  Weekend HTTP Requests
+-  Weekend HTTP Responses
+-  Weekend Web Developer Tools
+-  Weekend Introduction to Spark
+-  Weekend [Handlebars Templates in Spark](/java/web-applications-with-java/handlebars-templates-in-spark)
+-  Weekend [Using and Fine Tuning Layouts in Spark](/java/web-applications-with-java/using-and-fine-tuning-layouts-in-spark)
+-  Monday Hello Friend, Mad Libs, Change Machine, Previous Projects
+-  Monday Gathering Data with Forms
+-  Monday [Looping and Branching in Handlebars Templates](/java/web-applications-with-java/looping-and-branching-in-handlebars-templates)
+-  Monday [Optional: Persisting Data with Spark Session Storage](/java/web-applications-with-java/optional-persisting-data-with-spark-session-storage)
+-  Monday [Epicodus Blog: Back-End Logic](/java/web-applications-with-java/epicodus-blog-back-end-logic)
+-  Monday [Epicodus Blog: Routing and User Interfaces](/java/web-applications-with-java/epicodus-blog-routing-and-user-interfaces)
+-  Monday [Adding Custom CSS Files to Spark Applications](/java/web-applications-with-java/adding-custom-css-files-to-spark-applications)
+-  Tuesday [Epicodus Blog, CD Organizer, Kombucha Tracker, Resume Creator](/java/web-applications-with-java/epicodus-blog-cd-organizer-kombucha-tracker-resume-creator)
+-  Tuesday [Terminating Spark Correctly - Avoiding "Address in Use" Errors](/java/web-applications-with-java/terminating-spark-correctly-avoiding-address-in-use-errors)
+-  Tuesday [Epicodus Blog: Finding and Saving Objects](/java/web-applications-with-java/epicodus-blog-finding-and-saving-objects)
+-  Tuesday [Big Topic: Epicodus Blog, RESTful Routes, CRUD](/java/web-applications-with-java/big-topic-epicodus-blog-restful-routes-crud)
+-  Tuesday [Epicodus Blog: Frontend for CREATE and READ](/java/web-applications-with-java/epicodus-blog-frontend-for-create-and-read)
+-  Tuesday [Developer Reality: Agile Methodology](/java/web-applications-with-java/developer-reality-agile-methodology)
+-  Wednesday [Epicodus Blog, Places You've Been, Job Board, Backpacking Tracker](/java/web-applications-with-java/epicodus-blog-places-you-ve-been-job-board-backpacking-tracker)
+-  Wednesday [Epicodus Blog: UPDATE and DELETE Routes](/java/web-applications-with-java/epicodus-blog-update-and-delete-routes)
+-  Wednesday [Objects in Objects](/java/web-applications-with-java/objects-in-objects)
+-  Thursday [Blog, Expanding Previous Apps](/java/web-applications-with-java/blog-expanding-previous-apps)
+-  Friday Web Applications Independent Project

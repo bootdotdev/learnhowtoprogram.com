@@ -1,0 +1,31 @@
+- [PHP](/php)
+- Database basics with PHP
+
+&nbsp;
+
+-  Weekend [Database basics with PHP objectives](/php/database-basics-with-php/database-basics-with-php-objectives)
+-  Weekend [Database relations with SQL](/php/database-basics-with-php/database-relations-with-sql)
+-  Weekend [Configuring and Using MAMP with PHP](/php/database-basics-with-php/configuring-and-using-mamp-with-php)
+-  Weekend SQL Basics
+-  Weekend Database Naming Conventions
+-  Weekend [CRUD with MySQL](/php/database-basics-with-php/crud-with-mysql)
+-  Weekend [CRUD with MySQL 2](/php/database-basics-with-php/crud-with-mysql-2)
+-  Weekend [CRUD with MySQL 3](/php/database-basics-with-php/crud-with-mysql-3)
+-  Weekend [CRUD with MySQL 4](/php/database-basics-with-php/crud-with-mysql-4)
+-  Weekend [To do with SQL and Silex](/php/database-basics-with-php/to-do-with-sql-and-silex)
+-  Weekend [To do with Apache](/php/database-basics-with-php/to-do-with-apache)
+-  Monday [SQL practice](/php/database-basics-with-php/sql-practice)
+-  Monday [Relations practice](/php/database-basics-with-php/relations-practice)
+-  Monday [To do list and inventory](/php/database-basics-with-php/to-do-list-and-inventory)
+-  Monday [To do with relationships in SQL](/php/database-basics-with-php/to-do-with-relationships-in-sql)
+-  Monday [Relationships in Silex](/php/database-basics-with-php/relationships-in-silex)
+-  Monday [Database Best Practices Reference](/php/database-basics-with-php/database-best-practices-reference)
+-  Tuesday [To do, Animal shelter, Doctor's office](/php/database-basics-with-php/to-do-animal-shelter-doctor-s-office)
+-  Tuesday [HTTP methods and CRUD](/php/database-basics-with-php/http-methods-and-crud)
+-  Tuesday [Using PATCH and DELETE in PHP](/php/database-basics-with-php/using-patch-and-delete-in-php)
+-  Tuesday [Exporting MySQL Databases in phpMyAdmin](/php/database-basics-with-php/exporting-mysql-databases-in-phpmyadmin)
+-  Wednesday Best Restaurants in Town (two-day project)
+-  Thursday [Summary](/php/database-basics-with-php/summary)
+-  Thursday Weekly Technical Interview Practice: Databases with PHP
+-  Friday PHP database basics independent project
+-  Weekend [Introduction to Information Transfer](/php/database-basics-with-php/introduction-to-information-transfer)

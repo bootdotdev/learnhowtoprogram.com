@@ -1,8 +1,18 @@
 {{ define "sidebar" }}{{ if .Params.course }}{{ partial "course-nav.html" . }}{{ end }}{{ end }}
 {{ define "main" }}
+{{- if eq .Params.role "legacy" }}
+{{- with .Params.breadcrumbs }}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  {{- range . }}<a href="{{ .href }}">{{ .text }}</a> <span aria-hidden="true">/</span> {{ end }}
+</nav>
+{{- end }}
+{{- end }}
 <article data-pagefind-body>
   <h1>{{ .Title }}</h1>
-  {{ .Content }}
+  {{- if eq .Params.role "legacy" }}
+  <p class="archive-note">This lesson is from an earlier version of the curriculum, last updated around {{ .Params.captured }}. It is kept for reference and may describe outdated tools. See the <a href="/tracks">current courses</a>.</p>
+  {{- end }}
+  {{ partial "clean-html.html" .Content }}
 </article>
 {{- if eq .Params.role "lesson" }}
 {{- $siblings := where (where site.RegularPages "Params.role" "lesson") "Params.course" .Params.course }}

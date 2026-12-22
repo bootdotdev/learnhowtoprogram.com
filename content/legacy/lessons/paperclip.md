@@ -1,0 +1,5 @@
+Often you'll need to handle file uploads to your app. The most popular gem for helping out with this is Paperclip. Read the [Paperclip README](https://github.com/thoughtbot/paperclip) carefully and thoroughly. Note that they use the example of a user's image being called an "avatar". You can call the image on a model whatever you want, though; there's nothing special about the word "avatar".
+
+On your development machine, file uploads will be saved locally. In a production application, your web servers should be independent from your databases, so that you can add, remove, and restart web servers without affecting your data. Read [Heroku's article about using S3 with Paperclip](https://devcenter.heroku.com/articles/paperclip-s3) to see how to set up Paperclip with Heroku. (S3 is a special database specifically for storing files.) You should only use S3 in production; in development, stick with Paperclip's defaults that upload files to your local filesystem.
+
+The Heroku article mentions using config variables to store your S3 credentials. You should also read Heroku's article about [config variables](https://devcenter.heroku.com/articles/config-vars).

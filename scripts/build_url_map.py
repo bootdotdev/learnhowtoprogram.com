@@ -181,6 +181,13 @@ with open(os.path.join(ROOT, "data", "url-map.tsv"), "w", newline="") as f:
     w.writerow(["source_host", "source_path", "target_path", "rule", "words_or_wayback_captures"])
     w.writerows(rows)
 
+adopted = sorted({(r[0], r[2]) for r in rows if r[3] == "adopt-unique"})
+with open(os.path.join(ROOT, "content", "adopted.json"), "w") as f:
+    import json
+
+    json.dump([{"track": h, "path": p} for h, p in adopted], f, indent=1)
+    f.write("\n")
+
 summary = collections.Counter((r[0] if r[0] == "www-legacy" else "live", r[3]) for r in rows)
 for (kind, rule), n in sorted(summary.items()):
     print(f"{kind}\t{rule}\t{n}")
