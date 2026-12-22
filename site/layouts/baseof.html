@@ -15,7 +15,8 @@
     <meta property="og:type" content="{{ if eq .Params.role "lesson" }}article{{ else }}website{{ end }}">
     <meta property="og:site_name" content="{{ site.Title }}">
     <link rel="icon" href="/favicon.ico">
-    {{- with resources.Get "css/main.css" | minify | fingerprint }}
+    {{- $css := slice (resources.Get "css/main.css") (resources.Get "css/syntax-light.css") (resources.Get "css/syntax-dark.css") | resources.Concat "css/site.css" }}
+    {{- with $css | minify | fingerprint }}
     <link rel="stylesheet" href="{{ .RelPermalink }}">
     {{- end }}
   </head>

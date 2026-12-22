@@ -101,7 +101,7 @@
       "path" $entry.path
       "title" $entry.title
       "url" (printf "/%s.html" $entry.path)
-      "content" (dict "mediaType" "text/markdown" "value" .Content)
+      "content" (dict "mediaType" "text/markdown" "value" (cond $entry.index (replaceRE `\A- [^\n\[]*\n\n` "" .Content) .Content))
       "params" (dict
         "role" "legacy"
         "legacyCourse" (index (split $entry.path "/") 0)

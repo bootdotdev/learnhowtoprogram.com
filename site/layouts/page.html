@@ -10,7 +10,7 @@
 <article data-pagefind-body>
   <h1>{{ .Title }}</h1>
   {{- if eq .Params.role "legacy" }}
-  <p class="archive-note">This lesson is from an earlier version of the curriculum, last updated around {{ .Params.captured }}. It is kept for reference and may describe outdated tools. See the <a href="/tracks">current courses</a>.</p>
+  <p class="archive-note">This {{ if .Params.legacyIndex }}course{{ else }}lesson{{ end }} is from an earlier version of the curriculum, last updated around {{ .Params.captured }}. It is kept for reference and may describe outdated tools. See the <a href="/tracks">current courses</a>.</p>
   {{- end }}
   {{ partial "clean-html.html" .Content }}
 </article>

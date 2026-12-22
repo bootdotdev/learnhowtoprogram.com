@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light dark;
   --bg: #fff;
   --fg: #1c1e21;
   --muted: #5f6672;
@@ -205,4 +206,11 @@ blockquote {
   background: var(--code-bg);
   padding: 0.6rem 0.9rem;
   font-size: 0.95rem;
+}
+#search {
+  --pagefind-ui-primary: var(--accent);
+  --pagefind-ui-text: var(--fg);
+  --pagefind-ui-background: var(--bg);
+  --pagefind-ui-border: var(--line);
+  --pagefind-ui-tag: var(--code-bg);
 }
