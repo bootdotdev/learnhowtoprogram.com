@@ -1,0 +1,13 @@
+{{- /* The Boot.dev note for this page, if site/data/bootdev.yaml has one. */ -}}
+{{- $path := .RelPermalink | strings.TrimSuffix ".html" | strings.TrimSuffix "index" -}}
+{{- if ne $path "/" }}{{ $path = strings.TrimSuffix "/" $path }}{{ end -}}
+{{- $best := dict -}}
+{{- range site.Data.bootdev -}}
+  {{- $under := and .lessons (strings.HasPrefix $path (printf "%s/" .path)) -}}
+  {{- if or (eq $path .path) $under -}}
+    {{- if gt (len .path) (len ($best.path | default "")) }}{{ $best = . }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $best.text }}
+<aside class="bootdev-note">{{ . | markdownify }}</aside>
+{{- end -}}
