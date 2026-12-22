@@ -1,0 +1,42 @@
+- [JavaScript](/javascript)
+- Angular
+
+&nbsp;
+
+-  Weekend [Angular Objectives](/javascript/angular/angular-objectives)
+-  Weekend [TypeScript: Introduction and Installation](/javascript/angular/typescript-introduction-and-installation)
+-  Weekend [TypeScript: Compiling and Optional Typing](/javascript/angular/typescript-compiling-and-optional-typing)
+-  Weekend [TypeScript: Declaring Custom Classes](/javascript/angular/typescript-declaring-custom-classes)
+-  Weekend [TypeScript: Methods and Looping](/javascript/angular/typescript-methods-and-looping)
+-  Weekend [Week 13 Journal Prompt](/javascript/angular/week-13-journal-prompt)
+-  Monday [Week 13 Journal Discussion](/javascript/angular/week-13-journal-discussion)
+-  Monday TypeScript Practice and Introduction to Angular
+-  Monday [Modern JavaScript MVCs](/javascript/angular/modern-javascript-mvcs)
+-  Monday [Introduction to Angular](/javascript/angular/introduction-to-angular)
+-  Monday Angular CLI: Installation and Setup
+-  Monday Angular CLI: Creating a Project
+-  Monday [Root Module](/javascript/angular/root-module)
+-  Monday [Components](/intermediate-javascript)
+-  Monday [Class Annotation](/javascript/angular/class-annotation)
+-  Monday Using Variables in the Class Declaration
+-  Monday [Using Models](/javascript/angular/using-models)
+-  Monday [Views: Introduction to Directives](/javascript/angular/views-introduction-to-directives)
+-  Tuesday [To Do, Recipe Box](/javascript/angular/to-do-recipe-box)
+-  Tuesday [Event Bindings](/javascript/angular/event-bindings)
+-  Tuesday [Property Bindings](/javascript/angular/property-bindings)
+-  Tuesday [Two-Way Data Binding](/javascript/angular/two-way-data-binding)
+-  Tuesday [Conditional Directives](/javascript/angular/conditional-directives)
+-  Tuesday [Code Review Prep: Rebuilding a Site with Angular](/javascript/angular/code-review-prep-rebuilding-a-site-with-angular)
+-  Wednesday [Tap Room (Two-Day Project)](/javascript/angular/tap-room-two-day-project)
+-  Wednesday [Nested Components](/javascript/angular/nested-components)
+-  Wednesday [Creating a New Component](/javascript/angular/creating-a-new-component)
+-  Wednesday "Data Down, Actions Up"
+-  Wednesday Sending Data Down with Inputs
+-  Wednesday Passing Actions Up with EventEmitters
+-  Wednesday [Editing Models](/javascript/angular/editing-models)
+-  Wednesday [Template Reference Variables and Creating Objects](/javascript/angular/template-reference-variables-and-creating-objects)
+-  Wednesday [Filtering Data with Pipes](/javascript/angular/filtering-data-with-pipes)
+-  Thursday Technical Interview Prep: Angular
+-  Thursday Whiteboarding: Fibonacci Series and Pascal's Triangle
+-  Thursday Deploying to Firebase
+-  Friday Angular Independent Project

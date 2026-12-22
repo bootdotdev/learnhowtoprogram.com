@@ -125,11 +125,11 @@ def has_class(attrs, name):
     return name in (attrs.get("class") or "").split()
 
 
-def extract_one(archive, path, ts):
+def parse(archive, path, ts):
     page = open(raw_file(archive, path), encoding="utf-8", errors="replace").read()
     title = html.unescape(re.sub(r"\s+", " ", (re.search(r"<title>(.*?)</title>", page, re.S) or [None, ""])[1])).strip()
     title = re.sub(r"\s*\|\s*Epicodus.*$|\s*-\s*Epicodus.*$", "", title)
-    crumbs = re.findall(r">([^<>]+)</a>", grab(page, lambda t, a: t == "ul" and has_class(a, "breadcrumb")))
+    crumbs = re.findall(r'href="([^"]*)"[^>]*>([^<>]+)</a>', grab(page, lambda t, a: t == "ul" and has_class(a, "breadcrumb")))
     body = grab(page, lambda t, a: a.get("id") == "text")
     kind = "lesson"
     if not body:
@@ -144,18 +144,149 @@ def extract_one(archive, path, ts):
     md = subprocess.run(
         ["pandoc", "-f", "html", "-t", "gfm-raw_html", "--wrap=none"], input=body, capture_output=True, text=True
     ).stdout.strip()
-    md = re.sub(r"\(/web/\d+(?:id_)?/https?://www\.learnhowtoprogram\.com", "(", md)
     md = re.sub(r"https?://web\.archive\.org/web/\d+(?:[a-z]{2}_)?/", "", md)
-    words = len(md.split())
-    out = os.path.join(ROOT, "content", "legacy", path.strip("/") + ".md")
-    os.makedirs(os.path.dirname(out), exist_ok=True)
-    front = {"title": title, "legacy_path": path, "wayback": ts, "kind": kind, "breadcrumbs": [html.unescape(c).strip() for c in crumbs]}
-    with open(out, "w") as f:
-        f.write("---\n")
-        for k, v in front.items():
-            f.write(f"{k}: {json.dumps(v, ensure_ascii=False)}\n")
-        f.write("---\n\n" + md + "\n")
-    return path, ts, kind, words, title
+    md = re.sub(r"\(/web/\d+(?:[a-z]{2}_)?/", "(", md)
+    md = re.sub(r"\A#\s+[^\n]*\n+", "", md)
+    md = SECRET.sub("YOUR_ACCOUNT_SID", md)
+    md = TOKEN.sub("YOUR_AUTH_TOKEN", md)
+    if not title:
+        title = path.rsplit("/", 1)[-1].replace("-", " ").capitalize()
+    return {
+        "path": path,
+        "wayback": ts,
+        "kind": kind,
+        "title": title,
+        "breadcrumbs": [[site_path(h), html.unescape(c).strip()] for h, c in crumbs],
+        "md": md,
+        "words": len(md.split()),
+    }
+
+
+def site_path(href):
+    href = re.sub(r"^https?://(www\.)?learnhowtoprogram\.com", "", href.split("#")[0].split("?")[0])
+    return href.rstrip("/") if href.startswith("/") else None
+
+
+def canonical(path):
+    return "/".join(UUID.sub("", seg) for seg in path.split("/"))
+
+
+# Old lessons printed real API credentials in their examples.
+SECRET = re.compile(r"AC[0-9a-f]{32}")
+TOKEN = re.compile(r"\b[0-9a-f]{32}\b")
+GENERIC = {"pre-work", "career-services", "diversity-equity-and-inclusion", "journaling-curriculum"}
+
+
+def same_lesson(path, mapped):
+    """A recovered page is only redirected when the live lesson teaches the same thing."""
+    if path not in mapped or path.count("/") < 2:
+        return False
+    target, rule = mapped[path]
+    if rule.endswith("fallback-index"):
+        return False
+    if rule.endswith("slug-match"):
+        return path.split("/")[1] == "javascript" or target.split("/")[1] in GENERIC
+    return True
+
+
+LINK = re.compile(r"(!?)\[((?:[^\]\\]|\\.)*)\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
+DEAD_IMAGE = re.compile(r"dropbox(usercontent)?\.com|images\.learnhowtoprogram\.com|lorempixel\.com|epicodus\.com")
+
+
+def extract(archive, best):
+    import csv
+
+    live, mapped = set(), {}
+    with open(os.path.join(ROOT, "data", "live-urls.tsv")) as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            if r["host"] == "full-time":
+                live.add(r["path"])
+    with open(os.path.join(ROOT, "data", "url-map.tsv")) as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            if r["source_host"] == "www-legacy" and r["target_path"]:
+                mapped[r["source_path"]] = (r["target_path"], r["rule"])
+
+    pages = [parse(archive, p, ts) for p, (ts, _) in sorted(best.items()) if os.path.exists(raw_file(archive, p))]
+    groups = {}
+    for pg in pages:
+        groups.setdefault(canonical(pg["path"]), []).append(pg)
+
+    decisions, built = [], {}
+    for canon, variants in sorted(groups.items()):
+        pick = max(variants, key=lambda v: (v["words"], v["wayback"]))
+        lesson_match = next((mapped[v["path"]][0] for v in variants if same_lesson(v["path"], mapped)), None)
+        if lesson_match:
+            action, target = "redirect", lesson_match
+        elif pick["words"] >= 50:
+            action, target = "build", canon
+            built[canon] = pick
+        else:
+            action, target = "thin", ""
+        for v in variants:
+            decisions.append([v["path"], canon, action, target, v["words"], pick["title"]])
+
+    for d in decisions:
+        if d[2] == "thin":
+            parent = d[1]
+            while parent.count("/") > 1:
+                parent = parent.rsplit("/", 1)[0]
+                if parent in built:
+                    d[3] = parent
+                    break
+
+    known = {d[0]: d[3] for d in decisions if d[3]}
+    known.update({d[1]: d[3] for d in decisions if d[3]})
+
+    def relink(m):
+        bang, text, target = m.groups()
+        if bang:
+            return "" if DEAD_IMAGE.search(target) or not target.startswith("http") else m.group(0)
+        p = site_path(target)
+        if p is None:
+            return m.group(0)
+        anchor = "#" + target.split("#", 1)[1] if "#" in target else ""
+        if p in known:
+            return f"[{text}]({known[p]}{anchor})"
+        if p in live or p == "":
+            return f"[{text}]({p or '/'}{anchor})"
+        if p in mapped:
+            return f"[{text}]({mapped[p][0]})"
+        return text
+
+    out_dir = os.path.join(ROOT, "content", "legacy")
+    if os.path.isdir(out_dir):
+        import shutil
+
+        shutil.rmtree(out_dir)
+    manifest = []
+    for canon, pg in sorted(built.items()):
+        md = LINK.sub(relink, pg["md"])
+        md = re.sub(r"\n{3,}", "\n\n", md).strip()
+        rel = canon.strip("/") + ".md"
+        out = os.path.join(out_dir, rel)
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        with open(out, "w") as f:
+            f.write(md + "\n")
+        crumbs = [[known.get(h, h), c] for h, c in pg["breadcrumbs"] if h and (known.get(h) or h in live)]
+        manifest.append({
+            "path": canon.strip("/"),
+            "title": pg["title"],
+            "file": "legacy/" + rel,
+            "captured": pg["wayback"][:4],
+            "index": pg["kind"] == "index",
+            "breadcrumbs": [{"href": h, "text": c} for h, c in crumbs if h != canon],
+        })
+    with open(os.path.join(out_dir, "manifest.json"), "w") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    with open(os.path.join(ROOT, "data", "legacy-recovered.tsv"), "w") as f:
+        f.write("legacy_path\tcanonical_path\taction\ttarget\twords\ttitle\n")
+        for d in decisions:
+            f.write("\t".join(map(str, d)) + "\n")
+    counts = {}
+    for d in decisions:
+        counts[d[2]] = counts.get(d[2], 0) + 1
+    print(len(pages), "captures,", len(groups), "distinct pages,", len(built), "built;", counts)
 
 
 def main():
@@ -172,15 +303,6 @@ def main():
                     print(futs[fut], r, flush=True)
         print(len(best), "targets", counts)
     else:
-        rows = []
-        for p, (ts, _) in sorted(best.items()):
-            if os.path.exists(raw_file(archive, p)):
-                rows.append(extract_one(archive, p, ts))
-        with open(os.path.join(ROOT, "data", "legacy-recovered.tsv"), "w") as f:
-            f.write("legacy_path\twayback_timestamp\tkind\twords\ttitle\n")
-            for r in rows:
-                f.write("\t".join(map(str, r)) + "\n")
-        print(len(rows), "extracted of", len(best), "targets")
-
+        extract(archive, best)
 
 main()

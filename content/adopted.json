@@ -1,0 +1,902 @@
+[
+ {
+  "track": "full-time-pre-october",
+  "path": "/c-and-net/authentication-with-identity/whiteboard-practice"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/c-and-net/many-to-many-relationships/whiteboard-practice"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/c-and-net/test-driven-development-with-c/write-your-cover-letter"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/c-and-net/test-driven-development-with-c/write-your-resume"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/c-and-net/test-driven-development-with-c/writing-cover-letters-and-resumes"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/introduction-to-programming/arrays-and-looping/linkedin"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/react/functional-programming-with-javascript/build-your-own-rpg-haiku-checker"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/react/functional-programming-with-javascript/capstone-timeline-deadlines-and-brainstorming-homework"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/react/functional-programming-with-javascript/epicodus-job-board"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/react/independent-capstone/independent-capstone-project-week-overview"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/react/independent-capstone/review-capstone-planning-the-minimum-viable-product"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/react/independent-capstone/review-capstone-timeline-deadlines-and-brainstorming-homework"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/react/independent-capstone/review-independent-capstone-project-sign-up-and-proposal"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/react/independent-capstone/review-pitching-your-capstone"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/react/react-fundamentals/farmer's-market"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/react/react-fundamentals/independent-capstone-project-sign-up-and-proposal"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/react/react-with-apis/friday-capstone-day"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/react/react-with-apis/full-stack-development-project"
+ },
+ {
+  "track": "full-time-pre-october",
+  "path": "/react/react-with-apis/pitching-your-capstone"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/authentication-with-identity-part-2/library-catalog-recipe-box---part-5"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/authentication-with-identity-part-2/library-catalog-recipe-box---part-6-day-2"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/authentication-with-identity-part-2/library-catalog-recipe-box---part-7-day-3"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/authentication-with-identity/library-catalog-recipe-box---part-1"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/authentication-with-identity/library-catalog-recipe-box---part-2-day-2"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/authentication-with-identity/library-catalog-recipe-box---part-3-day-3"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/authentication-with-identity/library-catalog-recipe-box---part-4-day-4"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/database-basics-part-2/best-restaurants-in-town---part-1"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/database-basics-part-2/best-restaurants-in-town---part-2-day-2"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/database-basics-part-2/best-restaurants-in-town---part-3-day-3"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/database-basics-part-2/best-restaurants-in-town---part-4-day-4"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/many-to-many-relationships-part-2/refactoring-with-many-to-many-week-long-project---part-1"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/many-to-many-relationships-part-2/refactoring-with-many-to-many-week-long-project---part-2-day-2"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/many-to-many-relationships-part-2/refactoring-with-many-to-many-week-long-project---part-3-day-3"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/many-to-many-relationships-part-2/refactoring-with-many-to-many-week-long-project---part-4-day-4"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/many-to-many-relationships/university-registrar-doctor's-office-week-long-project---part-1"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/many-to-many-relationships/university-registrar-doctor's-office-week-long-project---part-2-day-2"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/many-to-many-relationships/university-registrar-doctor's-office-week-long-project---part-3-day-3"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/many-to-many-relationships/university-registrar-doctor's-office-week-long-project---part-4-day-4"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/team-week-part-2/team-week-presentations-and-code-review"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/test-driven-development-with-c/write-your-cover-letter"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/test-driven-development-with-c/write-your-resume"
+ },
+ {
+  "track": "part-time",
+  "path": "/c-and-net/test-driven-development-with-c/writing-cover-letters-and-resumes"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/asynchrony-and-apis-part-2/bike-index-cryptocurrency-analytics-app-api-of-choice-week-long-project---part-1"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/asynchrony-and-apis-part-2/bike-index-cryptocurrency-analytics-app-api-of-choice-week-long-project---part-2"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/asynchrony-and-apis-part-2/bike-index-cryptocurrency-analytics-app-api-of-choice-week-long-project---part-3"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/asynchrony-and-apis-part-2/bike-index-cryptocurrency-analytics-app-api-of-choice-week-long-project---part-4"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/asynchrony-and-apis/api-refactor-dino-ipsum"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/asynchrony-and-apis/homework-exception-handling-for-api-calls"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/asynchrony-and-apis/homework-making-api-calls-with-javascript"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/asynchrony-and-apis/homework-protecting-api-keys"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/asynchrony-and-apis/homework-speaking-up"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/asynchrony-and-apis/homework-sprucing-up-your-github"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/asynchrony-and-apis/homework-the-devtools-network-tab"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/asynchrony-and-apis/practicing-apis-via-postman-and-the-developer-console"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/object-oriented-javascript-part-2/game-of-choice---part-1"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/object-oriented-javascript-part-2/game-of-choice---part-2"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/object-oriented-javascript-part-2/game-of-choice---part-3"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/object-oriented-javascript-part-2/game-of-choice---part-4"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/object-oriented-javascript/homework-imposter-syndrome"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript-part-2/weekday-calculator-haiku-creator-rpg-week-long-project---part-1"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript-part-2/weekday-calculator-haiku-creator-rpg-week-long-project---part-2"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript-part-2/weekday-calculator-haiku-creator-rpg-week-long-project---part-3"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript-part-2/weekday-calculator-haiku-creator-rpg-week-long-project---part-4"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript-part-2/working-with-multiple-files"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript/homework-asking-and-listening"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript/homework-es6-classes"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript/homework-introduction-to-es6"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript/homework-meetups-and-networking"
+ },
+ {
+  "track": "part-time",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript/installing-dependencies-with-npm"
+ },
+ {
+  "track": "part-time",
+  "path": "/introduction-to-programming/arrays-and-looping-part-2/rewriting-git-history-with-rebase"
+ },
+ {
+  "track": "part-time",
+  "path": "/introduction-to-programming/git-html-and-css-part-2/homework-researching-online-and-helpful-resources"
+ },
+ {
+  "track": "part-time",
+  "path": "/introduction-to-programming/git-html-and-css-part-2/homework-weekend-homework-and-preparing-for-the-next-section"
+ },
+ {
+  "track": "part-time",
+  "path": "/introduction-to-programming/git-html-and-css-part-2/monday-schedule-and-expectations"
+ },
+ {
+  "track": "part-time",
+  "path": "/introduction-to-programming/javascript-and-web-browsers-part-2/homework-event-handling-with-event-listeners"
+ },
+ {
+  "track": "part-time",
+  "path": "/introduction-to-programming/javascript-and-web-browsers-part-2/homework-function-scope-versus-block-scope"
+ },
+ {
+  "track": "part-time",
+  "path": "/introduction-to-programming/javascript-and-web-browsers-part-2/homework-practical-tips-for-researching-web-apis"
+ },
+ {
+  "track": "part-time",
+  "path": "/introduction-to-programming/javascript-and-web-browsers-part-2/homework-removing-event-listeners"
+ },
+ {
+  "track": "part-time",
+  "path": "/introduction-to-programming/javascript-and-web-browsers-part-2/homework-understanding-web-apis-event-handling"
+ },
+ {
+  "track": "part-time",
+  "path": "/introduction-to-programming/javascript-and-web-browsers-part-2/homework-using-function-declarations-in-event-handling"
+ },
+ {
+  "track": "part-time",
+  "path": "/introduction-to-programming/javascript-and-web-browsers/homework-understanding-web-apis-the-dom"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/functional-programming-with-javascript-part-2/build-your-own-rpg-haiku-checker-multi-day-project"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/functional-programming-with-javascript-part-2/build-your-own-rpg-haiku-checker-multi-day-project-day-2"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/functional-programming-with-javascript-part-2/build-your-own-rpg-haiku-checker-multi-day-project-day-3"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/functional-programming-with-javascript-part-2/build-your-own-rpg-haiku-checker-multi-day-project-day-4"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-fundamentals-part-2/help-queue-merch-site-event-logger-multi-day-project"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-fundamentals-part-2/help-queue-merch-site-event-logger-multi-day-project-day-2"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-fundamentals-part-2/help-queue-merch-site-event-logger-multi-day-project-day-3"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-fundamentals-part-2/help-queue-merch-site-event-logger-multi-day-project-day-4"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-fundamentals/farmers-market-two-day-project"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-fundamentals/farmers-market-two-day-project-day-2"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-fundamentals/independent-capstone-project-sign-up-and-proposal"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-with-nosql-part-2/choose-your-own-adventure-one-week-project---part-1"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-with-nosql-part-2/choose-your-own-adventure-one-week-project---part-2-day-2"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-with-nosql-part-2/choose-your-own-adventure-one-week-project---part-3"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-with-nosql-part-2/choose-your-own-adventure-one-week-project---part-4"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-with-nosql/firestore-survey-quiz-of-choice-three-day-project---part-1"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-with-nosql/firestore-survey-quiz-of-choice-three-day-project---part-2"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-with-nosql/firestore-survey-quiz-of-choice-three-day-project---part-3"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-with-redux-part-2/forum-word-puzzle-tic-tac-toe-multi-day-project"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-with-redux-part-2/forum-word-puzzle-tic-tac-toe-multi-day-project-day-2"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-with-redux-part-2/forum-word-puzzle-tic-tac-toe-multi-day-project-day-3"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-with-redux-part-2/forum-word-puzzle-tic-tac-toe-multi-day-project-day-4"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-with-redux/forum-word-puzzle-tic-tac-toe-multi-day-project"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/react-with-redux/forum-word-puzzle-tic-tac-toe-multi-day-project-day-2"
+ },
+ {
+  "track": "part-time",
+  "path": "/react/team-week-part-2/team-week-presentations-and-code-review"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/authentication-with-identity-part-2/applying-for-internships-pt-1"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/authentication-with-identity-part-2/library-catalog-recipe-box---part-5"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/authentication-with-identity-part-2/library-catalog-recipe-box---part-6-day-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/authentication-with-identity-part-2/library-catalog-recipe-box---part-7-day-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/authentication-with-identity-part-2/whiteboard-practice"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/authentication-with-identity/library-catalog-recipe-box---part-1"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/authentication-with-identity/library-catalog-recipe-box---part-2-day-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/authentication-with-identity/library-catalog-recipe-box---part-3-day-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/authentication-with-identity/library-catalog-recipe-box---part-4-day-4"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/building-an-api-part-2/applying-for-internships-pt-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/building-an-api-part-2/review-internship-overview"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/database-basics-part-2/best-restaurants-in-town---part-1"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/database-basics-part-2/best-restaurants-in-town---part-2-day-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/database-basics-part-2/best-restaurants-in-town---part-3-day-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/database-basics-part-2/best-restaurants-in-town---part-4-day-4"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/many-to-many-relationships-part-2/refactoring-with-many-to-many-week-long-project---part-1"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/many-to-many-relationships-part-2/refactoring-with-many-to-many-week-long-project---part-2-day-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/many-to-many-relationships-part-2/refactoring-with-many-to-many-week-long-project---part-3-day-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/many-to-many-relationships-part-2/refactoring-with-many-to-many-week-long-project---part-4-day-4"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/many-to-many-relationships-part-2/whiteboard-practice"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/many-to-many-relationships/university-registrar-doctor's-office-week-long-project---part-1"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/many-to-many-relationships/university-registrar-doctor's-office-week-long-project---part-2-day-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/many-to-many-relationships/university-registrar-doctor's-office-week-long-project---part-3-day-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/many-to-many-relationships/university-registrar-doctor's-office-week-long-project---part-4-day-4"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/team-week-part-2/team-week-presentations-and-code-review"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/test-driven-development-with-c/write-your-cover-letter"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/test-driven-development-with-c/write-your-resume"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/c-and-net/test-driven-development-with-c/writing-cover-letters-and-resumes"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/asynchrony-and-apis-part-2/bike-index-cryptocurrency-analytics-app-api-of-choice-week-long-project---part-1"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/asynchrony-and-apis-part-2/bike-index-cryptocurrency-analytics-app-api-of-choice-week-long-project---part-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/asynchrony-and-apis-part-2/bike-index-cryptocurrency-analytics-app-api-of-choice-week-long-project---part-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/asynchrony-and-apis-part-2/bike-index-cryptocurrency-analytics-app-api-of-choice-week-long-project---part-4"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/asynchrony-and-apis/api-refactor-dino-ipsum-three-day-project---part-1"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/asynchrony-and-apis/api-refactor-dino-ipsum-three-day-project---part-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/asynchrony-and-apis/api-refactor-dino-ipsum-three-day-project---part-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/asynchrony-and-apis/homework-speaking-up"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/asynchrony-and-apis/homework-sprucing-up-your-github"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/object-oriented-javascript-part-2/game-of-choice---part-1"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/object-oriented-javascript-part-2/game-of-choice---part-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/object-oriented-javascript-part-2/game-of-choice---part-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/object-oriented-javascript-part-2/game-of-choice---part-4"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/object-oriented-javascript/homework-imposter-syndrome"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/object-oriented-javascript/linkedin"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/team-week-part-2/team-week-presentations-and-code-review"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript-part-2/weekday-calculator-haiku-creator-rpg-week-long-project---part-1"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript-part-2/weekday-calculator-haiku-creator-rpg-week-long-project---part-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript-part-2/weekday-calculator-haiku-creator-rpg-week-long-project---part-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript-part-2/weekday-calculator-haiku-creator-rpg-week-long-project---part-4"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript-part-2/working-with-multiple-files"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript/homework-asking-and-listening"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript/homework-meetups-and-networking"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/intermediate-javascript/test-driven-development-and-environments-with-javascript/installing-dependencies-with-npm"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/introduction-to-programming/arrays-and-looping-part-2/rewriting-git-history-with-rebase"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/introduction-to-programming/git-html-and-css-part-2/homework-researching-online-and-helpful-resources"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/introduction-to-programming/git-html-and-css-part-2/homework-weekend-homework-and-preparing-for-the-next-section"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/introduction-to-programming/git-html-and-css-part-2/monday-schedule-and-expectations"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/introduction-to-programming/git-html-and-css-part-2/sunday-schedule-and-expectations"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/introduction-to-programming/javascript-and-web-browsers-part-2/homework-event-handling-with-event-listeners"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/introduction-to-programming/javascript-and-web-browsers-part-2/homework-function-scope-versus-block-scope"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/introduction-to-programming/javascript-and-web-browsers-part-2/homework-practical-tips-for-researching-web-apis"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/introduction-to-programming/javascript-and-web-browsers-part-2/homework-removing-event-listeners"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/introduction-to-programming/javascript-and-web-browsers-part-2/homework-understanding-web-apis-event-handling"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/introduction-to-programming/javascript-and-web-browsers-part-2/homework-using-function-declarations-in-event-handling"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/introduction-to-programming/javascript-and-web-browsers/homework-understanding-web-apis-the-dom"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/functional-programming-with-javascript-part-2/build-your-own-rpg-haiku-checker-multi-day-project"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/functional-programming-with-javascript-part-2/build-your-own-rpg-haiku-checker-multi-day-project-day-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/functional-programming-with-javascript-part-2/build-your-own-rpg-haiku-checker-multi-day-project-day-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/functional-programming-with-javascript-part-2/build-your-own-rpg-haiku-checker-multi-day-project-day-4"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/functional-programming-with-javascript/capstone-timeline-deadlines-and-brainstorming-homework"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/functional-programming-with-javascript/epicodus-job-board"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/independent-capstone/independent-capstone-project-week-overview"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/independent-capstone/review-capstone-planning-the-minimum-viable-product"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/independent-capstone/review-capstone-timeline-deadlines-and-brainstorming-homework"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/independent-capstone/review-independent-capstone-project-sign-up-and-proposal"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/independent-capstone/review-pitching-your-capstone"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-fundamentals-part-2/help-queue-merch-site-event-logger-multi-day-project"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-fundamentals-part-2/help-queue-merch-site-event-logger-multi-day-project-day-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-fundamentals-part-2/help-queue-merch-site-event-logger-multi-day-project-day-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-fundamentals-part-2/help-queue-merch-site-event-logger-multi-day-project-day-4"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-fundamentals/farmers-market-two-day-project"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-fundamentals/farmers-market-two-day-project-day-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-fundamentals/independent-capstone-project-sign-up-and-proposal"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-apis-part-2/continued-work-on-your-capstone"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-apis-part-2/react-with-api-multi-week-project"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-apis-part-2/react-with-api-multi-week-project-day-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-apis-part-2/react-with-api-multi-week-project-day-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-apis-part-2/react-with-api-multi-week-project-day-4"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-apis/full-stack-development-project"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-apis/pitching-your-capstone"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-apis/react-with-api-multi-week-project"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-apis/react-with-api-multi-week-project-day-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-apis/react-with-api-multi-week-project-day-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-nosql-part-2/choose-your-own-adventure-one-week-project---part-1"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-nosql-part-2/choose-your-own-adventure-one-week-project---part-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-nosql-part-2/choose-your-own-adventure-one-week-project---part-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-nosql/firestore-survey-quiz-of-choice-three-day-project---part-1"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-nosql/firestore-survey-quiz-of-choice-three-day-project---part-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-nosql/firestore-survey-quiz-of-choice-three-day-project---part-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-redux-part-2/forum-word-puzzle-tic-tac-toe-multi-day-project"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-redux-part-2/forum-word-puzzle-tic-tac-toe-multi-day-project-day-2"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-redux-part-2/forum-word-puzzle-tic-tac-toe-multi-day-project-day-3"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-redux-part-2/forum-word-puzzle-tic-tac-toe-multi-day-project-day-4"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-redux/forum-word-puzzle-tic-tac-toe-multi-day-project"
+ },
+ {
+  "track": "part-time-evening",
+  "path": "/react/react-with-redux/forum-word-puzzle-tic-tac-toe-multi-day-project-day-2"
+ },
+ {
+  "track": "workshops",
+  "path": "/intro-to-programming-workshop/conclusion"
+ },
+ {
+  "track": "workshops",
+  "path": "/intro-to-programming-workshop/further-exploration"
+ },
+ {
+  "track": "workshops",
+  "path": "/intro-to-programming-workshop/interactivity-with-javascript-and-jquery"
+ },
+ {
+  "track": "workshops",
+  "path": "/intro-to-programming-workshop/intro-to-javascript"
+ },
+ {
+  "track": "workshops",
+  "path": "/intro-to-programming-workshop/publishing-your-site-with-github-pages"
+ },
+ {
+  "track": "workshops",
+  "path": "/intro-to-programming-workshop/styling-css"
+ },
+ {
+  "track": "workshops",
+  "path": "/intro-to-programming-workshop/welcome"
+ },
+ {
+  "track": "workshops",
+  "path": "/intro-to-programming-workshop/writing-html"
+ },
+ {
+  "track": "workshops",
+  "path": "/online-accessible-workshop/conclusion"
+ },
+ {
+  "track": "workshops",
+  "path": "/online-accessible-workshop/further-exploration"
+ },
+ {
+  "track": "workshops",
+  "path": "/online-accessible-workshop/interactivity-with-javascript-and-jquery"
+ },
+ {
+  "track": "workshops",
+  "path": "/online-accessible-workshop/intro-to-javascript"
+ },
+ {
+  "track": "workshops",
+  "path": "/online-accessible-workshop/styling-css"
+ },
+ {
+  "track": "workshops",
+  "path": "/online-accessible-workshop/using-glitch"
+ },
+ {
+  "track": "workshops",
+  "path": "/online-accessible-workshop/welcome-to-the-workshop"
+ },
+ {
+  "track": "workshops",
+  "path": "/online-accessible-workshop/writing-html"
+ }
+]

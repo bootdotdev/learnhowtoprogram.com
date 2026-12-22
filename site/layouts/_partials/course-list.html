@@ -5,3 +5,28 @@
   <li><a href="/{{ $course }}">{{ .Title }}</a> <span>{{ $count }} lessons</span></li>
   {{- end }}
 </ul>
+{{- $workshops := where (where site.RegularPages "Params.role" "lesson") "Params.course" "" }}
+{{- with $workshops }}
+<h2 id="workshops">Workshops</h2>
+<p>Short introductions for complete beginners.</p>
+{{- range .GroupByParam "sectionTitle" }}
+<h3>{{ .Key }}</h3>
+<ul>
+  {{- range .Pages.ByWeight }}
+  <li><a href="{{ .RelPermalink | strings.TrimSuffix ".html" }}">{{ .Title }}</a></li>
+  {{- end }}
+</ul>
+{{- end }}
+{{- end }}
+{{- $archived := where (where site.RegularPages "Params.role" "legacy") "Params.legacyIndex" true }}
+{{- $roots := slice }}
+{{- range $archived }}{{ if not (in (strings.TrimPrefix "/" .RelPermalink) "/") }}{{ $roots = $roots | append . }}{{ end }}{{ end }}
+{{- with $roots }}
+<h2 id="archived-courses">Archived courses</h2>
+<p>Older courses that are no longer updated.</p>
+<ul class="course-list">
+  {{- range sort . "Title" }}
+  <li><a href="{{ .RelPermalink | strings.TrimSuffix ".html" }}">{{ .Title }}</a></li>
+  {{- end }}
+</ul>
+{{- end }}

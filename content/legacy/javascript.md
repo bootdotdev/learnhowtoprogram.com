@@ -1,0 +1,142 @@
+- JavaScript
+
+- (Pre-Work) [Getting Started at Epicodus](/intermediate-javascript)
+  -  Weekend [Growth Mindset](/pre-work/getting-started-at-epicodus/growth-mindset)
+  -  Weekend [Making Epicodus an Inclusive Place](/javascript/getting-started-at-epicodus/making-epicodus-an-inclusive-place)
+  -  Weekend [Pair Programming](/pre-work/getting-started-at-epicodus/pair-programming)
+  -  Weekend [How to Ask for Help](/pre-work/getting-started-at-epicodus/how-to-ask-for-help)
+  -  Weekend [Curriculum Details](/javascript/getting-started-at-epicodus/curriculum-details)
+  -  Weekend Weekly Schedule
+  -  Weekend [Independent Projects and Code Reviews](/pre-work/getting-started-at-epicodus/independent-projects-and-code-reviews)
+  -  Weekend [Making the Most of Code School](/pre-work/getting-started-at-epicodus/making-the-most-of-code-school)
+  -  Weekend [Student Handbook](/javascript/getting-started-at-epicodus/student-handbook)
+- (Pre-Work) [Getting Started with JavaScript](/intermediate-javascript)
+  -  Weekend [Welcome to JavaScript](/intermediate-javascript/setting-up-javascript/welcome-to-javascript)
+  -  Weekend Documentation and Resources
+  -  Weekend [Installing Node.js](/javascript/getting-started-with-javascript/installing-node-js)
+  -  Weekend [JavaScript Installation and Setup Homework](/javascript/getting-started-with-javascript/javascript-installation-and-setup-homework)
+- (Pre-Work) Javascript with Webpack and Testing
+  -  Weekend Adding Front-End Dependencies
+  -  Weekend Jasmine
+  -  Weekend Karma
+  -  Weekend Behavior-Driven Development Review
+  -  Weekend The Red, Green, Refactor Workflow
+  -  Weekend Test Driven Development with Jasmine
+  -  Weekend Debugging with Karma and Jasmine
+- (Week 1) Test Driven Development
+  -  Weekend Test Driven Development Objectives
+  -  Monday [Webpack and npm Practice](/intermediate-javascript/test-driven-development-and-environments-with-javascript/webpack-and-npm-practice)
+  -  Tuesday [Test It Out, Sudoku Checker, Project Euler](/intermediate-javascript/test-driven-development-and-environments-with-javascript/test-it-out-sudoku-checker-project-euler)
+  -  Tuesday [Introduction to ES6](/intermediate-javascript/test-driven-development-and-environments-with-javascript/introduction-to-es6)
+  -  Tuesday Transpiling ES6 with Babel
+  -  Tuesday ES6 Classes
+  -  Tuesday [Variables in ES6](/javascript/test-driven-development/variables-in-es6)
+  -  Tuesday [Template Literals in ES6](/javascript/test-driven-development/template-literals-in-es6)
+  -  Tuesday [Webpack Configuration Reference with Karma, Jasmine and Babel](/javascript/test-driven-development/webpack-configuration-reference-with-karma-jasmine-and-babel)
+  -  Wednesday Haiku Creator, RPG, Sudoku Solver (Two-Day Project)
+  -  Thursday Developer Reality: Documentation and Process
+  -  Thursday Whiteboard Practice: Javascript Strings
+  -  Friday Test Driven Development with Webpack Independent Project
+- (Week 2) [Asynchrony and APIs](/javascript/asynchrony-and-apis)
+  -  Weekend [Asynchrony in JavaScript](/intermediate-javascript/asynchrony-and-apis/asynchrony-in-javascript)
+  -  Weekend [Arrow Functions](/javascript/asynchrony-and-apis/arrow-functions)
+  -  Weekend Exploring Asynchrony with setInterval and setTimeout
+  -  Weekend Exception Handling in JavaScript
+  -  Monday [Introduction to APIs and AJAX](/javascript/asynchrony-and-apis/introduction-to-apis-and-ajax)
+  -  Monday [Testing API Calls with Postman](/intermediate-javascript/asynchrony-and-apis/testing-api-calls-with-postman)
+  -  Monday [Making API Calls with JavaScript](/intermediate-javascript/asynchrony-and-apis/making-api-calls-with-javascript)
+  -  Monday [Managing API Keys](/intermediate-javascript)
+  -  Tuesday [Tamagotchi, Animal Farm, Pandemic, Flashcards](/javascript/asynchrony-and-apis/tamagotchi-animal-farm-pandemic-flashcards)
+  -  Tuesday [Using Promises to Handle Async Code](/javascript/asynchrony-and-apis/using-promises-to-handle-async-code)
+  -  Tuesday Promises in ES6
+  -  Wednesday [Dino Ipsum, Bike Index, Google Maps (Two-Day Project)](/javascript/asynchrony-and-apis/dino-ipsum-bike-index-google-maps-two-day-project)
+  -  Wednesday Further Exploration: Chaining Promises
+  -  Wednesday [Developer Reality: Pull Requests and Submitting Great Work](/javascript/asynchrony-and-apis/developer-reality-pull-requests-and-submitting-great-work)
+  -  Thursday [Whiteboarding Practice: Objects](/javascript/asynchrony-and-apis/whiteboarding-practice-objects)
+  -  Friday [Asynchrony and APIs in JavaScript Independent Project](/javascript/asynchrony-and-apis/asynchrony-and-apis-in-javascript-independent-project)
+- (Week 3) [Angular](/javascript/angular)
+  -  Weekend [Angular Objectives](/javascript/angular/angular-objectives)
+  -  Weekend [TypeScript: Introduction and Installation](/javascript/angular/typescript-introduction-and-installation)
+  -  Weekend [TypeScript: Compiling and Optional Typing](/javascript/angular/typescript-compiling-and-optional-typing)
+  -  Weekend [TypeScript: Declaring Custom Classes](/javascript/angular/typescript-declaring-custom-classes)
+  -  Weekend [TypeScript: Methods and Looping](/javascript/angular/typescript-methods-and-looping)
+  -  Monday TypeScript Practice and Introduction to Angular
+  -  Monday [Modern JavaScript MVCs](/javascript/angular/modern-javascript-mvcs)
+  -  Monday [Introduction to Angular](/javascript/angular/introduction-to-angular)
+  -  Monday Angular CLI: Installation and Setup
+  -  Monday Angular CLI: Creating a Project
+  -  Monday [Root Module](/javascript/angular/root-module)
+  -  Monday [Components](/intermediate-javascript)
+  -  Monday [Class Annotation](/javascript/angular/class-annotation)
+  -  Monday Using Variables in the Class Declaration
+  -  Monday [Using Models](/javascript/angular/using-models)
+  -  Monday [Views: Introduction to Directives](/javascript/angular/views-introduction-to-directives)
+  -  Tuesday [To Do, Recipe Box](/javascript/angular/to-do-recipe-box)
+  -  Tuesday [Event Bindings](/javascript/angular/event-bindings)
+  -  Tuesday [Property Bindings](/javascript/angular/property-bindings)
+  -  Tuesday [Two-Way Data Binding](/javascript/angular/two-way-data-binding)
+  -  Tuesday [Conditional Directives](/javascript/angular/conditional-directives)
+  -  Tuesday [Code Review Prep: Rebuilding a Site with Angular](/javascript/angular/code-review-prep-rebuilding-a-site-with-angular)
+  -  Wednesday [Tap Room (Two-Day Project)](/javascript/angular/tap-room-two-day-project)
+  -  Wednesday [Nested Components](/javascript/angular/nested-components)
+  -  Wednesday [Creating a New Component](/javascript/angular/creating-a-new-component)
+  -  Wednesday "Data Down, Actions Up"
+  -  Wednesday Sending Data Down with Inputs
+  -  Wednesday Passing Actions Up with EventEmitters
+  -  Wednesday [Editing Models](/javascript/angular/editing-models)
+  -  Wednesday [Template Reference Variables and Creating Objects](/javascript/angular/template-reference-variables-and-creating-objects)
+  -  Wednesday [Filtering Data with Pipes](/javascript/angular/filtering-data-with-pipes)
+  -  Thursday Technical Interview Prep: Angular
+  -  Thursday Whiteboarding: Fibonacci Series and Pascal's Triangle
+  -  Thursday Deploying to Firebase
+  -  Friday Angular Independent Project
+- (Week 4) [Angular Extended](/javascript/angular-extended)
+  -  Weekend [Angular Extended Objectives](/javascript/angular-extended/angular-extended-objectives)
+  -  Weekend [Multi-Page Angular Applications](/javascript/angular-extended/multi-page-angular-applications)
+  -  Weekend [Implementing a Router](/javascript/angular-extended/implementing-a-router)
+  -  Weekend [Managing and Navigating Multiple Routes](/javascript/angular-extended/managing-and-navigating-multiple-routes)
+  -  Weekend [Dynamic Routing: Navigation](/javascript/angular-extended/dynamic-routing-navigation)
+  -  Weekend [Dynamic Routing: Retrieving Parameters](/javascript/angular-extended/dynamic-routing-retrieving-parameters)
+  -  Weekend [Team Week: Project Pitch](/javascript/angular-extended/team-week-project-pitch)
+  -  Weekend LinkedIn, Mock Interviews, and Cover Letters Preparation
+  -  Tuesday Online Store, Discussion Forum, Craigslist
+  -  Tuesday [Dependency Injection](/javascript/angular-extended/dependency-injection)
+  -  Tuesday [Services](/javascript/angular-extended/services)
+  -  Tuesday [Firebase: Introduction and Setup](/intermediate-javascript)
+  -  Tuesday [Firebase: Retrieving Data](/javascript/angular-extended/firebase-retrieving-data)
+  -  Tuesday [Firebase: Saving Data](/javascript/angular-extended/firebase-saving-data)
+  -  Tuesday Firebase: Finding and Retrieving Entries
+  -  Wednesday [Online Store, Choose Your Own Adventure](/javascript/angular-extended/online-store-choose-your-own-adventure)
+  -  Wednesday [Firebase: Updating Entries](/javascript/angular-extended/firebase-updating-entries)
+  -  Wednesday [Firebase: Deleting Entries](/javascript/angular-extended/firebase-deleting-entries)
+  -  Wednesday Subscribing to Observables
+  -  Wednesday [Deploying Angular Applications](/javascript/angular-extended/deploying-angular-applications)
+  -  Thursday Crowdfunding, Minesweeper
+  -  Thursday [Technical Interview Prep: Angular Extended](/javascript/angular-extended/technical-interview-prep-angular-extended)
+  -  Thursday [Whiteboarding Practice: Filtering Arrays with Javascript](/javascript/angular-extended/whiteboarding-practice-filtering-arrays-with-javascript)
+  -  Thursday [Optional: NASA API Part 1 Retrieving Data](/javascript/angular-extended/optional-nasa-api-part-1-retrieving-data)
+  -  Thursday Optional: NASA API Part 2 Saving Data with Firebase
+  -  Thursday Optional: User Authentication
+  -  Thursday Optional: Protecting Routes with Redirect
+  -  Thursday Optional Setting up A Route Guard
+  -  Friday Angular Extended Independent Project
+- (Week 5) [Team Week](/intermediate-javascript)
+  -  Weekend [Team Week Objectives](/javascript/team-week/team-week-objectives)
+  -  Monday [Git with Collaborators: Setup](/javascript/team-week/git-with-collaborators-setup)
+  -  Monday [Git with Collaborators: Workflow](/javascript/team-week/git-with-collaborators-workflow)
+  -  Monday [Git: Rewriting History](/javascript/team-week/git-rewriting-history)
+  -  Thursday Team Week Presentations and Code Review
+
+Toggle navigation
+
+[Tracks](/tracks)
+
+- 
+
+&nbsp;
+
+- 
+
+[![Learn to program at Epicodus](https://static1.squarespace.com/static/5524448ee4b0d6f6b83ab9e2/t/57cf3de246c3c4d2933aa57c/1529949737992/?format=1500w "Learn to program at Epicodus")](http://www.epicodus.com)
+
+© 2019 [Epicodus](http://www.epicodus.com/), Inc.

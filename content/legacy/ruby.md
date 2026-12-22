@@ -1,0 +1,168 @@
+- Ruby
+
+- (Pre-Work) Getting Started at Epicodus
+  -  Weekend Growth Mindset
+  -  Weekend Making Epicodus an Inclusive Place
+  -  Weekend Pair Programming
+  -  Weekend How to Ask for Help
+  -  Weekend Weekly Schedule
+  -  Weekend Curriculum Details
+  -  Weekend Independent Projects and Code Reviews
+  -  Weekend Making the Most of Code School
+- (Pre-Work) [Getting Started with Ruby](/ruby)
+  -  Weekend Welcome to Ruby
+  -  Weekend Installing Ruby
+  -  Weekend Documentation
+  -  Weekend Homework: Ruby Installation and Setup
+- (Pre-Work) Ruby Basics
+  -  Weekend Interactive RuBy (IRB)
+  -  Weekend Objects and Methods: Strings and Numbers
+  -  Weekend Practice: Objects and Methods
+  -  Weekend Arguments to Methods
+  -  Weekend Practice: Arguments to Methods
+  -  Weekend Arrays and Ranges
+  -  Weekend Practice: Arrays and Ranges
+  -  Weekend Variables
+  -  Weekend Practice: Variables
+  -  Weekend Hash Class
+  -  Weekend Practice: Hash Class
+  -  Weekend Receivers and Return Values
+  -  Weekend Practice: Receivers and Return Values
+  -  Weekend Defining Methods
+  -  Weekend Practice: Defining Methods
+  -  Weekend Defining Methods with Arguments
+  -  Weekend Practice: Defining Methods with Arguments
+- (Pre-Work) Ruby Branching and Looping
+  -  Weekend Loops
+  -  Weekend Practice: Loops
+  -  Weekend Each Loops
+  -  Weekend Practice: Each Loops
+  -  Weekend Methods Using Loops
+  -  Weekend Practice: Methods Using Loops
+  -  Weekend Boolean Objects
+  -  Weekend Practice: Boolean Objects
+  -  Weekend Methods Using Branches and Booleans
+  -  Weekend Practice: Methods Using Branches and Booleans
+  -  Weekend More Complex Branching
+  -  Weekend Practice: More Complex Branching
+  -  Weekend Nil and Falsiness
+  -  Weekend Practice: Ping-pong Test
+  -  Weekend Methods Extended
+- (Pre-Work) Sinatra
+  -  Weekend Introduction to Sinatra
+  -  Weekend Ruby Gems
+  -  Weekend Variable scope
+  -  Weekend Static Pages
+  -  Weekend Practice: Static Pages
+  -  Weekend Using Views
+  -  Weekend Practice: Using Views
+  -  Weekend Dynamic Views
+  -  Weekend Practice: Dynamic Views
+  -  Weekend Using Forms
+  -  Weekend Practice: Using Forms
+- (Week 1) Behavior-Driven Development with Ruby
+  -  Weekend Ruby Behavior-Driven Development Objectives
+  -  Weekend Behavior-Driven Development Review
+  -  Weekend The Red, Green, Refactor Workflow
+  -  Weekend Using RSpec
+  -  Weekend Debugging Ruby
+  -  Weekend Ruby Style Guide
+  -  Monday Ping-Pong, Title Case, Leetspeak, Queen Attack, Clock Angle
+  -  Monday New Objects with .new()
+  -  Monday Hash Class
+  -  Tuesday Scrabble Score, Numbers to Words
+  -  Tuesday BDD with Sinatra
+  -  Tuesday Debugging with launchy
+  -  Wednesday Title Case, Scrabble, Rock Paper Scissors, Find and Replace, Palindromes
+  -  Wednesday Deploy to Heroku
+  -  Thursday Coin Combinations, Prime Sifting, Allergies
+  -  Thursday Optional: Coin Combination Live Coding
+- (Week 2) Object-Oriented Ruby
+  -  Weekend Object-oriented Ruby objectives
+  -  Weekend Introduction to Classes
+  -  Weekend Creating Our Own Classes
+  -  Weekend Creating Classes with Sinatra
+  -  Weekend Exposing Class Properties
+  -  Monday Triangles, Parcels, DIY Hash
+  -  Monday Class Methods and Class Variables
+  -  Monday HTTP Methods in Sinatra
+  -  Monday Class Methods and Class Variables with Sinatra
+  -  Tuesday To Do, Places You've Been, Tamagotchi
+  -  Tuesday Finding and Retrieving Objects
+  -  Tuesday Objects with Sinatra Routes and Pages (RESTful Routing)
+  -  Tuesday Sinatra Route Reference
+  -  Tuesday Ruby Objects Within Ruby Objects
+  -  Wednesday Dealership, CD Organizer, Hangman
+  -  Wednesday Initializing with Hashes
+  -  Wednesday Attr_reader
+  -  Wednesday Attr_writer and Attr_accessor
+  -  Thursday Contacts, Go Fish
+  -  Thursday Weekly Technical Interview Prep: Object-Oriented Ruby
+- (Week 3) Ruby Database Basics
+  -  Weekend Database Basics Objectives
+  -  Weekend Installing Postgres
+  -  Weekend Relational Database Concepts
+  -  Weekend SQL Basics
+  -  Weekend Using SQL with Ruby
+  -  Weekend Databases, Objects and Testing
+  -  Weekend To Do with SQL
+  -  Monday SQL and To Do
+  -  Monday Front End/Back End, User stories
+  -  Monday Database Schema and Relationship Types
+  -  Monday Integration Testing with SQL and Sinatra
+  -  Monday Find and One-to-Many with Lists and Tasks
+  -  Tuesday Doctor's Office or Animal Shelter
+  -  Tuesday Select Form Fields in Sinatra
+  -  Tuesday HTTP PATCH, DELETE and CRUD
+  -  Tuesday Using PATCH and DELETE
+  -  Wednesday Train System, Library (Two-day project)
+  -  Wednesday Using Many-to-Many Relationships
+  -  Wednesday Many-to-Many with Sinatra
+  -  Wednesday Optional: SQL JOIN Statements
+  -  Thursday Weekly Technical Interview Prep: Database Basics
+  -  Thursday Optional: To Do Routing Review
+  -  Thursday Optional: Database Naming Conventions Review
+- (Week 4) Databases with Active Record
+  -  Weekend Active Record Objectives
+  -  Weekend Team Week: Project Pitch
+  -  Weekend Inheritance and Modules
+  -  Weekend Active Record, Rake, and Migrations
+  -  Weekend Active Record Queries
+  -  Weekend Active Record Associations
+  -  Weekend Active Record Naming Conventions
+  -  Weekend Team Week Preparation
+  -  Monday To Do, Employee Tracker, Team League
+  -  Monday Active Record Validations
+  -  Monday Active Record Callbacks
+  -  Tuesday Survey, Point of Sale
+  -  Tuesday Shortcuts with Bundler and Dir
+  -  Tuesday Redirect
+  -  Tuesday Many-to-Many Associations
+  -  Tuesday CRUD Functionality with Many-to-Many Associations
+  -  Wednesday [Recipes (Two-day project)](/ruby/databases-with-active-record/recipes-two-day-project)
+  -  Wednesday Bundle Exec
+  -  Wednesday shoulda-matchers
+  -  Wednesday Integration Testing with More Complex Apps
+  -  Thursday Database Indexes
+- (Week 5) Team Week
+  -  Weekend Team Week Objectives
+  -  Weekend Ruby Shortcuts and Syntactic Sugar
+  -  Weekend Partials in Sinatra
+  -  Monday Git with Collaborators: Setup
+  -  Monday Git with Collaborators: Workflow
+  -  Monday Git: Rewriting History
+  -  Thursday Team Week Presentations and Code Review
+- Further Exploration
+  -  Weekend Supplementary Ruby
+
+Toggle navigation
+
+Courses
+
+- 
+
+&nbsp;
+
+- 
+
+© 2017 [Epicodus](http://www.epicodus.com/), Inc.

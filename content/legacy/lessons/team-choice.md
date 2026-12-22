@@ -1,0 +1,1 @@
+Team up with another pair and come up with a project that uses an API of some sort. Write out stories, prioritize what to work on, and build something! Use this as an opportunity to practice your branching skills. Whenever you finish a feature, open a pull request and have the other pair review it. This will be a two-day project; switch pairs between days.

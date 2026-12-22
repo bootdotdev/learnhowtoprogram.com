@@ -1,0 +1,36 @@
+- [JavaScript](/javascript)
+- Angular Extended
+
+&nbsp;
+
+-  Weekend [Angular Extended Objectives](/javascript/angular-extended/angular-extended-objectives)
+-  Weekend [Multi-Page Angular Applications](/javascript/angular-extended/multi-page-angular-applications)
+-  Weekend [Implementing a Router](/javascript/angular-extended/implementing-a-router)
+-  Weekend [Managing and Navigating Multiple Routes](/javascript/angular-extended/managing-and-navigating-multiple-routes)
+-  Weekend [Dynamic Routing: Navigation](/javascript/angular-extended/dynamic-routing-navigation)
+-  Weekend [Dynamic Routing: Retrieving Parameters](/javascript/angular-extended/dynamic-routing-retrieving-parameters)
+-  Weekend [Team Week: Project Pitch](/javascript/angular-extended/team-week-project-pitch)
+-  Weekend LinkedIn, Mock Interviews, and Cover Letters Preparation
+-  Weekend Week 14 Journal Prompt
+-  Monday Week 14 Journal Discussion
+-  Tuesday Online Store, Discussion Forum, Craigslist
+-  Tuesday [Dependency Injection](/javascript/angular-extended/dependency-injection)
+-  Tuesday [Services](/javascript/angular-extended/services)
+-  Tuesday [Firebase: Introduction and Setup](/intermediate-javascript)
+-  Tuesday [Firebase: Retrieving Data](/javascript/angular-extended/firebase-retrieving-data)
+-  Tuesday [Firebase: Saving Data](/javascript/angular-extended/firebase-saving-data)
+-  Tuesday Firebase: Finding and Retrieving Entries
+-  Wednesday [Online Store, Choose Your Own Adventure](/javascript/angular-extended/online-store-choose-your-own-adventure)
+-  Wednesday [Firebase: Updating Entries](/javascript/angular-extended/firebase-updating-entries)
+-  Wednesday [Firebase: Deleting Entries](/javascript/angular-extended/firebase-deleting-entries)
+-  Wednesday Subscribing to Observables
+-  Wednesday [Deploying Angular Applications](/javascript/angular-extended/deploying-angular-applications)
+-  Thursday Crowdfunding, Minesweeper
+-  Thursday [Technical Interview Prep: Angular Extended](/javascript/angular-extended/technical-interview-prep-angular-extended)
+-  Thursday [Whiteboarding Practice: Filtering Arrays with Javascript](/javascript/angular-extended/whiteboarding-practice-filtering-arrays-with-javascript)
+-  Thursday [Optional: NASA API Part 1 Retrieving Data](/javascript/angular-extended/optional-nasa-api-part-1-retrieving-data)
+-  Thursday Optional: NASA API Part 2 Saving Data with Firebase
+-  Thursday Optional: User Authentication
+-  Thursday Optional: Protecting Routes with Redirect
+-  Thursday Optional Setting up A Route Guard
+-  Friday Angular Extended Independent Project

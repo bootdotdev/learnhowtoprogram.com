@@ -1,0 +1,1 @@
+Create a `Dictionary` class. When you create a new dictionary (such as one for English), you should be able to add words and their definition by calling a method and passing in a hash as an argument. You should be able to search the dictionary by passing in the first few letters of a word and returning all of the words that start with those letters, along with their definitions.

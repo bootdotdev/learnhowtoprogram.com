@@ -1,0 +1,11 @@
+{{- /* Remove links, images and embeds that pointed at Epicodus services that are gone or need a student login. */ -}}
+{{- $s := . | string -}}
+{{- $s = replaceRE `(?s)<a\s[^>]*href="https?://[^"/]*(?:epicodus\.com|epicodus\.squarespace\.com|michaelepicodus\.site44\.com)[^"]*"[^>]*>(.*?)</a>` "$1" $s -}}
+{{- $s = replaceRE `<img[^>]*src="https?://(?:lh3\.googleusercontent\.com|(?:www\.)?epicodus\.com)[^"]*"[^>]*>` "" $s -}}
+{{- $s = replaceRE `(?s)<iframe[^>]*docs\.google\.com/forms[^>]*>.*?</iframe>` "" $s -}}
+{{- range site.Data.dead_links -}}
+  {{- $s = replaceRE (printf `(?s)<a\s[^>]*href="https?://(?:www\.)?%s[^"]*"[^>]*>(.*?)</a>` .) "$1" $s -}}
+  {{- $s = replaceRE (printf `<img[^>]*src="https?://(?:www\.)?%s[^"]*"[^>]*>` .) "" $s -}}
+{{- end -}}
+{{- $s = replaceRE `<p>\s*</p>` "" $s -}}
+{{- return ($s | safeHTML) -}}

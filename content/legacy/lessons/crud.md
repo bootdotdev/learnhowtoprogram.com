@@ -1,0 +1,3 @@
+There's a common pattern in building with database-backed objects called **CRUD**: create, read, update, destroy. The idea is that just about everything you would want to do on a database-backed object can be boiled down to these four actions. Often, if you are missing one of these actions for an object, your interface will be incomplete. It's a useful framework and will come up quite a bit as you design software.
+
+When you're designing your own interfaces, it can be helpful stick to these basic four interfaces, plus the fifth for listing or searching; if you're doing anything more, you might be better off using a new class to embody that behavior. You can think of CRUD as an extension of OO in a way.

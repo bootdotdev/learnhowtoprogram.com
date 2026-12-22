@@ -29,6 +29,14 @@ The script needs local clones of the deployed `epicodus/lhtp-*` GitHub Pages rep
 python3 scripts/build_url_map.py path/to/built-sites
 ```
 
+## Archived courses
+
+`content/legacy/` holds older courses (Ruby, Java, PHP, Android and others) recovered from the Wayback Machine and rebuilt at their original URLs. `scripts/recover_wayback.py` regenerates them from a directory of saved captures.
+
+## Redirects
+
+`scripts/build_redirects.py` writes `data/redirects.csv` after a Hugo build. It folds the old track subdomains into `www` and sends legacy URLs that were not rebuilt to the closest current page. The file is loaded into a Cloudflare Bulk Redirect list named `learnhowtoprogram_redirects`.
+
 ## License
 
 The curriculum in `content/` is GPL-3.0-or-later. See `content/LICENSE-EPICODUS.md` and `content/SOURCE.md`.

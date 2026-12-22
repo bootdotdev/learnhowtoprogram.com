@@ -3,29 +3,34 @@
   in /content (mounted at assets/curriculum). Slugs must match the old
   Docusaurus build exactly, which derived them from lesson titles:
   see titleToId in github.com/epicodus/lhtp/scripts/utils.mjs.
+
+  The primary track is built in full. Lessons that only ever existed on another
+  track are listed in content/adopted.json and built from that track's layout.
+  Courses recovered from the Wayback Machine come from content/legacy.
 */}}
-{{ $track := site.Params.track }}
+{{ $primary := site.Params.track }}
 {{ $top := resources.Get "curriculum/lhtp2/curriculum-layout.yaml" | transform.Unmarshal }}
+{{ $adopted := newScratch }}
+{{ range resources.Get "curriculum/adopted.json" | transform.Unmarshal }}
+  {{ $adopted.SetInMap .track .path true }}
+{{ end }}
+{{ $added := newScratch }}
 {{ $courseWeight := 0 }}
-{{ range where $top.tracks "name" $track }}
+{{ $tracks := where $top.tracks "name" $primary }}
+{{ range $top.tracks }}{{ if ne .name $primary }}{{ $tracks = $tracks | append . }}{{ end }}{{ end }}
+
+{{ range $tracks }}
+  {{ $track := .name }}
+  {{ $isPrimary := eq $track $primary }}
+  {{ $wanted := $adopted.Get $track | default dict }}
   {{ range .course_layouts }}
     {{ $courseWeight = add $courseWeight 1 }}
     {{ $layoutDir := printf "curriculum/%s/%s" .repo .directory }}
     {{ $courseRepo := .repo }}
+    {{ $isRoot := .root | default false }}
     {{ $course := resources.Get (printf "%s/%s" $layoutDir .filename) | transform.Unmarshal }}
     {{ $courseID := partial "title-to-id.html" $course.title }}
-
-    {{ with resources.Get (printf "curriculum/%s/%s" $courseRepo $course.homepage) }}
-      {{ $body := replaceRE `(?s)\A---\n.*?\n---\n` "" .Content }}
-      {{ $.AddPage (dict
-        "path" $courseID
-        "title" $course.title
-        "url" (printf "/%s.html" $courseID)
-        "weight" $courseWeight
-        "content" (dict "mediaType" "text/markdown" "value" (partial "fix-markdown.html" $body))
-        "params" (dict "role" "course" "course" $courseID "courseTitle" $course.title)
-      ) }}
-    {{ end }}
+    {{ $prefix := cond $isRoot "" (printf "/%s" $courseID) }}
 
     {{ $sectionWeight := 0 }}
     {{ range $course.sections }}
@@ -42,31 +47,68 @@
         {{ $title := .title }}
         {{ with $seen.Get $stem }}{{ if gt . 1 }}{{ $title = printf "%s (day %d)" $title . }}{{ end }}{{ end }}
         {{ $lessonID := partial "title-to-id.html" $title }}
+        {{ $url := printf "%s/%s/%s" $prefix $sectionID $lessonID }}
         {{ $icon := cond (eq .type "lesson") "📓" "✏️" }}
         {{ $source := printf "curriculum/%s/%s" $repo .filename }}
         {{ $day := .day }}
         {{ $file := .filename }}
-        {{ with resources.Get $source }}
-          {{ $.AddPage (dict
-            "path" (printf "%s/%s/%s" $courseID $sectionID $lessonID)
-            "title" (printf "%s %s" $icon $title)
-            "url" (printf "/%s/%s/%s.html" $courseID $sectionID $lessonID)
-            "weight" (add (mul $courseWeight 1000000) (add (mul $sectionWeight 1000) $lessonWeight))
-            "content" (dict "mediaType" "text/markdown" "value" (partial "fix-markdown.html" .Content))
-            "params" (dict
-              "role" "lesson"
-              "course" $courseID
-              "courseTitle" $course.title
-              "section" $sectionID
-              "sectionTitle" $section.section
-              "day" $day
-              "source" (printf "%s/%s" $repo $file)
-            )
-          ) }}
-        {{ else }}
-          {{ warnf "missing lesson source %s" $source }}
+        {{ if and (or $isPrimary (index $wanted $url)) (not ($added.Get $url)) }}
+          {{ with resources.Get $source }}
+            {{ $added.Set $url true }}
+            {{ if and (not $isRoot) (not ($added.Get (printf "course:%s" $courseID))) }}
+              {{ $added.Set (printf "course:%s" $courseID) true }}
+              {{ with resources.Get (printf "curriculum/%s/%s" $courseRepo $course.homepage) }}
+                {{ $body := replaceRE `(?s)\A---\n.*?\n---\n` "" .Content }}
+                {{ $.AddPage (dict
+                  "path" $courseID
+                  "title" $course.title
+                  "url" (printf "/%s.html" $courseID)
+                  "weight" $courseWeight
+                  "content" (dict "mediaType" "text/markdown" "value" (partial "fix-markdown.html" $body))
+                  "params" (dict "role" "course" "course" $courseID "courseTitle" $course.title)
+                ) }}
+              {{ end }}
+            {{ end }}
+            {{ $.AddPage (dict
+              "path" (strings.TrimPrefix "/" $url)
+              "title" (printf "%s %s" $icon $title)
+              "url" (printf "%s.html" $url)
+              "weight" (add (mul $courseWeight 1000000) (add (mul $sectionWeight 1000) $lessonWeight))
+              "content" (dict "mediaType" "text/markdown" "value" (partial "fix-markdown.html" .Content))
+              "params" (dict
+                "role" "lesson"
+                "course" (cond $isRoot "" $courseID)
+                "courseTitle" $course.title
+                "section" $sectionID
+                "sectionTitle" $section.section
+                "day" $day
+                "source" (printf "%s/%s" $repo $file)
+              )
+            ) }}
+          {{ else }}
+            {{ warnf "missing lesson source %s" $source }}
+          {{ end }}
         {{ end }}
       {{ end }}
     {{ end }}
+  {{ end }}
+{{ end }}
+
+{{ range resources.Get "curriculum/legacy/manifest.json" | transform.Unmarshal }}
+  {{ $entry := . }}
+  {{ with resources.Get (printf "curriculum/%s" .file) }}
+    {{ $.AddPage (dict
+      "path" $entry.path
+      "title" $entry.title
+      "url" (printf "/%s.html" $entry.path)
+      "content" (dict "mediaType" "text/markdown" "value" .Content)
+      "params" (dict
+        "role" "legacy"
+        "legacyCourse" (index (split $entry.path "/") 0)
+        "legacyIndex" $entry.index
+        "captured" $entry.captured
+        "breadcrumbs" $entry.breadcrumbs
+      )
+    ) }}
   {{ end }}
 {{ end }}

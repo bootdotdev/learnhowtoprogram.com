@@ -1,0 +1,173 @@
+- Java
+
+- (Pre-Work) Getting Started at Epicodus
+  -  Weekend [Learn How to Program](/java/getting-started-at-epicodus/learn-how-to-program)
+  -  Weekend Growth Mindset
+  -  Weekend Making Epicodus an Inclusive Place
+  -  Weekend Making the Most of Code School
+  -  Weekend [Pair Programming](/pre-work/getting-started-at-epicodus/pair-programming)
+  -  Weekend [How to Ask for Help](/pre-work/getting-started-at-epicodus/how-to-ask-for-help)
+  -  Weekend [Weekly Schedule](/java/getting-started-at-epicodus/weekly-schedule)
+  -  Weekend [Independent Projects and Code Reviews](/pre-work/getting-started-at-epicodus/independent-projects-and-code-reviews)
+- (Pre-Work) Getting Started with Java
+  -  Weekend Welcome to Java
+  -  Weekend Installing Java
+  -  Weekend Getting Started with IntelliJ IDEA
+  -  Weekend [Installation and Setup Homework](/java/getting-started-with-java/installation-and-setup-homework)
+  -  Weekend Java Documentation and Resources
+- (Pre-Work) Java Basics
+  -  Weekend [Java REPL](/java/java-basics/java-repl)
+  -  Weekend [Strings, Integers, Variables, and More](/java/java-basics/strings-integers-variables-and-more)
+  -  Weekend [Objects and Basic Methods in Java](/java/java-basics/objects-and-basic-methods-in-java)
+  -  Weekend [Primitives and Wrapper Classes in Java](/java/java-basics/primitives-and-wrapper-classes-in-java)
+  -  Weekend [Writing and Compiling a Java Program](/java/java-basics/writing-and-compiling-a-java-program)
+  -  Weekend [Importing Code And Receiving User Input](/java/java-basics/importing-code-and-receiving-user-input)
+  -  Weekend [Transforming Data Types: parseInt](/java/java-basics/transforming-data-types-parseint)
+  -  Weekend [Writing Custom Methods in Java](/java/java-basics/writing-custom-methods-in-java)
+  -  Weekend [Booleans, Branching, and Operators](/java/java-basics/booleans-branching-and-operators)
+  -  Weekend [Data Structures: Java Arrays and ArrayLists](/java/java-basics/data-structures-java-arrays-and-arraylists)
+  -  Weekend [Loops in Java](/java/java-basics/loops-in-java)
+  -  Weekend [Declaring Custom Classes in Java](/java/java-basics/declaring-custom-classes-in-java)
+  -  Weekend Using Custom Classes in Java Applications
+  -  Weekend Custom Methods and Objects
+  -  Weekend Instantiating Objects with Constructors
+  -  Weekend Comparing Strings
+  -  Weekend Dynamically Creating Objects and Interacting with Users
+  -  Monday [Java Debugging Techniques and Tips](/java/java-basics/java-debugging-techniques-and-tips)
+- (Week 1) Behavior Driven Development with Java
+  -  Weekend [Behavior-Driven Development with Java Objectives](/java/behavior-driven-development-with-java/behavior-driven-development-with-java-objectives)
+  -  Monday [Dealership, Triangle Tracker, CD Store, and Parcels](/java/behavior-driven-development-with-java/dealership-triangle-tracker-cd-store-and-parcels)
+  -  Monday Behavior-Driven Development Review
+  -  Monday The "Red, Green, Refactor" Workflow
+  -  Monday [Testing with JUnit in IntelliJ: Cloning Starter Code](/java/behavior-driven-development-with-java/testing-with-junit-in-intellij-cloning-starter-code)
+  -  Monday Testing with JUnit in IntelliJ - Setup and Testing
+  -  Monday [Red, Green, Refactor with JUnit in IntelliJ](/java/behavior-driven-development-with-java/red-green-refactor-with-junit-in-intellij)
+  -  Tuesday [Scrabble Scorer, Rock-Paper-Scissors, Anagrams, and Prime Sifting](/java/behavior-driven-development-with-java/scrabble-scorer-rock-paper-scissors-anagrams-and-prime-sifting)
+  -  Tuesday Java Primitives: char
+  -  Tuesday [Data Structures: ArrayList in Java](/java/behavior-driven-development-with-java/data-structures-arraylist-in-java)
+  -  Tuesday Data Structures: HashMap
+  -  Tuesday [Generating Random Numbers](/java/behavior-driven-development-with-java/generating-random-numbers)
+  -  Tuesday [Big Topic: Encapsulation and Visibility](/java/behavior-driven-development-with-java/big-topic-encapsulation-and-visibility)
+  -  Tuesday Testing with Objects
+  -  Tuesday Git: Ignoring Files
+  -  Wednesday [Leap Year, Rectangles, Word Game, and More](/java/behavior-driven-development-with-java/leap-year-rectangles-word-game-and-more)
+  -  Wednesday Gradle and Project Dependencies
+  -  Wednesday [Polished and Portfolio Ready: What Does it Mean?](/java/behavior-driven-development-with-java/polished-and-portfolio-ready-what-does-it-mean)
+  -  Wednesday [Working with Dates and Times in Java](/java/behavior-driven-development-with-java/working-with-dates-and-times-in-java)
+  -  Wednesday [Developer Reality: Pull Requests and Submitting Great Work](/java/behavior-driven-development-with-java/developer-reality-pull-requests-and-submitting-great-work)
+  -  Wednesday [Formatted Strings - Improving upon concatenation in Java](/java/behavior-driven-development-with-java/formatted-strings-improving-upon-concatenation-in-java)
+  -  Thursday [Choose Your Own Adventure, Tic Tac Toe, BlackJack](/java/behavior-driven-development-with-java/choose-your-own-adventure-tic-tac-toe-blackjack)
+  -  Thursday Nested Looping
+  -  Thursday [Further Exploration: Additional Collection Types and Data Structures](/java/behavior-driven-development-with-java/further-exploration-additional-collection-types-and-data-structures)
+  -  Friday [Behavior-Driven Development Independent Project](/java/behavior-driven-development-with-java/behavior-driven-development-independent-project)
+- (Week 2) [Web Applications with Java](/java/web-applications-with-java)
+  -  Weekend [Web Applications with Java Objectives](/java/web-applications-with-java/web-applications-with-java-objectives)
+  -  Weekend [Big Topic: POJOs, Static Variables and Methods](/java/web-applications-with-java/big-topic-pojos-static-variables-and-methods)
+  -  Weekend Web Clients and Servers
+  -  Weekend Uniform Resource Locator (URL)
+  -  Weekend HTTP Requests
+  -  Weekend HTTP Responses
+  -  Weekend Web Developer Tools
+  -  Weekend Introduction to Spark
+  -  Weekend [Handlebars Templates in Spark](/java/web-applications-with-java/handlebars-templates-in-spark)
+  -  Weekend [Using and Fine Tuning Layouts in Spark](/java/web-applications-with-java/using-and-fine-tuning-layouts-in-spark)
+  -  Monday Hello Friend, Mad Libs, Change Machine, Previous Projects
+  -  Monday Gathering Data with Forms
+  -  Monday [Looping and Branching in Handlebars Templates](/java/web-applications-with-java/looping-and-branching-in-handlebars-templates)
+  -  Monday [Optional: Persisting Data with Spark Session Storage](/java/web-applications-with-java/optional-persisting-data-with-spark-session-storage)
+  -  Monday [Epicodus Blog: Back-End Logic](/java/web-applications-with-java/epicodus-blog-back-end-logic)
+  -  Monday [Epicodus Blog: Routing and User Interfaces](/java/web-applications-with-java/epicodus-blog-routing-and-user-interfaces)
+  -  Monday [Adding Custom CSS Files to Spark Applications](/java/web-applications-with-java/adding-custom-css-files-to-spark-applications)
+  -  Tuesday [Epicodus Blog, CD Organizer, Kombucha Tracker, Resume Creator](/java/web-applications-with-java/epicodus-blog-cd-organizer-kombucha-tracker-resume-creator)
+  -  Tuesday [Terminating Spark Correctly - Avoiding "Address in Use" Errors](/java/web-applications-with-java/terminating-spark-correctly-avoiding-address-in-use-errors)
+  -  Tuesday [Epicodus Blog: Finding and Saving Objects](/java/web-applications-with-java/epicodus-blog-finding-and-saving-objects)
+  -  Tuesday [Big Topic: Epicodus Blog, RESTful Routes, CRUD](/java/web-applications-with-java/big-topic-epicodus-blog-restful-routes-crud)
+  -  Tuesday [Epicodus Blog: Frontend for CREATE and READ](/java/web-applications-with-java/epicodus-blog-frontend-for-create-and-read)
+  -  Tuesday [Developer Reality: Agile Methodology](/java/web-applications-with-java/developer-reality-agile-methodology)
+  -  Wednesday [Epicodus Blog, Places You've Been, Job Board, Backpacking Tracker](/java/web-applications-with-java/epicodus-blog-places-you-ve-been-job-board-backpacking-tracker)
+  -  Wednesday [Epicodus Blog: UPDATE and DELETE Routes](/java/web-applications-with-java/epicodus-blog-update-and-delete-routes)
+  -  Wednesday [Objects in Objects](/java/web-applications-with-java/objects-in-objects)
+  -  Thursday [Blog, Expanding Previous Apps](/java/web-applications-with-java/blog-expanding-previous-apps)
+  -  Friday Web Applications Independent Project
+- (Week 3) Database Basics
+  -  Weekend [Database Basics Objectives](/c-and-net/database-basics/database-basics-objectives)
+  -  Weekend [Database Relationships: One-to-Many](/java/database-basics/database-relationships-one-to-many)
+  -  Weekend SQL Basics
+  -  Weekend [Working with Postgres Outside of the Classroom](/java/database-basics/working-with-postgres-outside-of-the-classroom)
+  -  Weekend Comparing Objects and Type Casting
+  -  Weekend [Interfaces](/java/database-basics/interfaces)
+  -  Weekend [Big Topic: Understanding the Data Access Object Pattern](/java/database-basics/big-topic-understanding-the-data-access-object-pattern)
+  -  Monday SQL and Schema Practice, To Do, Address Book
+  -  Monday [Weekly Project: To Do List (In Class)](/java/database-basics/weekly-project-to-do-list-in-class)
+  -  Monday [To Do List: Integrating a Database - Part 1](/java/database-basics/to-do-list-integrating-a-database-part-1)
+  -  Monday [To Do List: Integrating a Database - Part 2](/java/database-basics/to-do-list-integrating-a-database-part-2)
+  -  Monday [To Do List: Updating Routes](/java/database-basics/to-do-list-updating-routes)
+  -  Monday User Stories
+  -  Tuesday [Animal Shelter, Game of Choice](/java/database-basics/animal-shelter-game-of-choice)
+  -  Tuesday To Do List: Objects Within Objects
+  -  Tuesday [To Do List: Routing Objects within Objects](/java/database-basics/to-do-list-routing-objects-within-objects)
+  -  Tuesday [HTTP Methods and HTML Forms](/java/database-basics/http-methods-and-html-forms)
+  -  Wednesday Crowd-Sourced Review Site (Two-Day Project)
+  -  Wednesday SQL: Querying, Ordering, and More
+  -  Wednesday [Optional: Switching from H2 to Postgres for Java To Do List](/java/database-basics/optional-switching-from-h2-to-postgres-for-java-to-do-list)
+  -  Thursday [Technical Interview Prep: Java Database Basics](/java/database-basics/technical-interview-prep-java-database-basics)
+  -  Thursday [Developer Reality Series: Meetups](/java/database-basics/developer-reality-series-meetups)
+  -  Thursday Advanced Database Relationships
+  -  Friday [Database Basics Independent Project](/c-and-net/database-basics/database-basics-independent-project)
+- (Week 4) [API Development & Extended Topics](/java/api-development-extended-topics)
+  -  Weekend [API Development & Extended Topics Objectives](/java/api-development-extended-topics/api-development-extended-topics-objectives)
+  -  Weekend [Team Week: Project Pitch](/java/api-development-extended-topics/team-week-project-pitch)
+  -  Weekend [Big Topic: What is an API?](/java/api-development-extended-topics/big-topic-what-is-an-api)
+  -  Weekend Constants
+  -  Weekend [Weekly Project: Jadle, Agile, and More](/java/api-development-extended-topics/weekly-project-jadle-agile-and-more)
+  -  Weekend [Jadle: Data Model, Method Signatures, and More](/java/api-development-extended-topics/jadle-data-model-method-signatures-and-more)
+  -  Weekend [Jadle: Creating a Database Structure](/java/api-development-extended-topics/jadle-creating-a-database-structure)
+  -  Weekend [Jadle: Implementing DAO and Sql2o](/java/api-development-extended-topics/jadle-implementing-dao-and-sql2o)
+  -  Monday [Building Jadle](/java/api-development-extended-topics/building-jadle)
+  -  Tuesday [Many-to-Many Relationships: Part 1](/java/api-development-extended-topics/many-to-many-relationships-part-1)
+  -  Tuesday [Many-to-Many Relationships: Part 2](/java/api-development-extended-topics/many-to-many-relationships-part-2)
+  -  Tuesday [Jadle: Frontend, JSON/GSON, and Postman](/java/api-development-extended-topics/jadle-frontend-json-gson-and-postman)
+  -  Tuesday [Jadle: Adding Routes and Testing with Postman](/java/api-development-extended-topics/jadle-adding-routes-and-testing-with-postman)
+  -  Tuesday [Jadle: Filters and Completing Routes](/java/api-development-extended-topics/jadle-filters-and-completing-routes)
+  -  Tuesday [Many to Many Routes and Frontend](/java/api-development-extended-topics/many-to-many-routes-and-frontend)
+  -  Tuesday Optional: Join Statements
+  -  Tuesday [Jadle Day Two](/java/api-development-extended-topics/jadle-day-two)
+  -  Wednesday [Big Topic: Interfaces and Inheritance - Part 1](/java/api-development-extended-topics/big-topic-interfaces-and-inheritance-part-1)
+  -  Wednesday [Big Topic: Interfaces and Inheritance - Part 2](/java/api-development-extended-topics/big-topic-interfaces-and-inheritance-part-2)
+  -  Wednesday [Abstract Classes](/java/api-development-extended-topics/abstract-classes)
+  -  Wednesday [Storing Inherited Classes with Single Table Inheritance](/java/api-development-extended-topics/storing-inherited-classes-with-single-table-inheritance)
+  -  Wednesday [Interfaces and Inheritance Practice](/java/api-development-extended-topics/interfaces-and-inheritance-practice)
+  -  Wednesday [Understanding Exceptions](/java/api-development-extended-topics/understanding-exceptions)
+  -  Wednesday [Defining and Using Custom Exceptions](/java/api-development-extended-topics/defining-and-using-custom-exceptions)
+  -  Wednesday [Working With Time in Java - An Introduction](/java/api-development-extended-topics/working-with-time-in-java-an-introduction)
+  -  Wednesday [Sorting Custom Objects Using Comparable and Comparator](/java/api-development-extended-topics/sorting-custom-objects-using-comparable-and-comparator)
+  -  Wednesday [Sorting Review Instances](/java/api-development-extended-topics/sorting-review-instances)
+  -  Wednesday [Optional: Switching from H2 to Postgres](/java/api-development-extended-topics/optional-switching-from-h2-to-postgres)
+  -  Wednesday [Optional: Installing Postgres](/java/api-development-extended-topics/optional-installing-postgres)
+  -  Wednesday [Optional: Backing Up and Restoring Schema](/java/api-development-extended-topics/optional-backing-up-and-restoring-schema)
+  -  Wednesday [Optional: Going Live - AKA Deploying Spark Applications with Postgres to Heroku](/java/api-development-extended-topics/optional-going-live-aka-deploying-spark-applications-with-postgres-to-heroku)
+  -  Wednesday [Internship Process](/java/api-development-extended-topics/internship-process)
+  -  Wednesday [Demo Day](/java/api-development-extended-topics/demo-day)
+  -  Wednesday [Internship & Career Prep Day Homework](/java/api-development-extended-topics/internship-career-prep-day-homework)
+  -  Thursday [Internship & Career Prep Day Classwork](/java/api-development-extended-topics/internship-career-prep-day-classwork)
+  -  Friday [API Development & Extended Topics Independent Project](/java/api-development-extended-topics/api-development-extended-topics-independent-project)
+- (Week 5) Team Week
+  -  Weekend [Team Week Objectives](/java/team-week/team-week-objectives)
+  -  Monday [Git with Collaborators: Setup](/java/team-week/git-with-collaborators-setup)
+  -  Monday [Git with Collaborators: Workflow](/java/team-week/git-with-collaborators-workflow)
+  -  Monday [Git: Rewriting History](/java/team-week/git-rewriting-history)
+  -  Thursday [Team Week Presentations and Code Review](/java/team-week/team-week-presentations-and-code-review)
+
+Toggle navigation
+
+[Tracks](/tracks)
+
+- 
+
+&nbsp;
+
+- 
+
+[![Learn to program at Epicodus](https://static1.squarespace.com/static/5524448ee4b0d6f6b83ab9e2/t/57cf3de246c3c4d2933aa57c/1529949737992/?format=1500w "Learn to program at Epicodus")](http://www.epicodus.com)
+
+© 2019 [Epicodus](http://www.epicodus.com/), Inc.

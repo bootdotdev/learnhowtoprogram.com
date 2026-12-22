@@ -1,0 +1,5 @@
+Before you continue, you need to agree with me about how you can use this website and its content. All of the content on this site is copyright 2013 Michael Kaiser-Nyman. This site is intended for you to teach yourself and, if you'd like, your friends how to program. You may not use it for any other purpose, such as teaching a class or copying the content to another location, unless you [email me](http://www.cloudflare.com/email-protection#e984808a81888c85a9858c889b8781869e9d86999b868e9b8884c78a8684) and I give you permission.
+
+The web application that powers this site is [open-sourced](https://github.com/michaelrkn/textbook), which means that if you are a programmer (and if you aren't yet, you will be when you're done with this course!), you are welcome to use the code however you like (subject to the MIT license included in the `readme` file).
+
+If you don't agree with the above paragraphs, please leave this site. If you are at all uncertain about what the above paragraphs mean, [email me](http://www.cloudflare.com/email-protection#90fdf9f3f8f1f5fcd0fcf5f1e2fef8ffe7e4ffe0e2fff7e2f1fdbef3fffd) before continuing to use this site. Thanks!
